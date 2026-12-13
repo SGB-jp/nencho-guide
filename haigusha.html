@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>基礎控除・配偶者控除等申告書 書き方ガイド（非公式）</title>
+<style>
+:root{--bg:#f3f5f8;--card:#fff;--tx:#16202e;--mu:#586476;--pri:#1b4f9c;--pb:#e6eefa;--bd:#cdd5e0;
+--ok:#0b6b38;--okb:#e3f4ea;--no:#5d6675;--nob:#eceff3;--wn:#8a4f00;--wnb:#fff1d6;--me:#5a2f8f;--meb:#efe8f9}
+@media (prefers-color-scheme:dark){:root{--bg:#10151d;--card:#1a212c;--tx:#e8edf4;--mu:#a3adbc;--pri:#8db6f5;--pb:#1f2c42;--bd:#303a49;
+--ok:#7fd6a2;--okb:#17301f;--no:#aab3c0;--nob:#242c38;--wn:#f2c070;--wnb:#3a2d12;--me:#c9a9f2;--meb:#2b2140}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.75 "Hiragino Sans","Yu Gothic UI","Noto Sans JP","Meiryo",sans-serif;
+padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+main{max-width:640px;margin:0 auto;padding:16px 16px 40px}
+h1{font-size:1.25rem;margin:4px 0 4px;line-height:1.5}
+h2{font-size:1.2rem;line-height:1.55;margin:18px 0 10px}
+.sub{color:var(--mu);font-size:.9rem;margin:0 0 10px}
+.notice{background:var(--wnb);color:var(--wn);border-radius:10px;padding:10px 12px;font-size:.88rem;line-height:1.65;margin:10px 0}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px 14px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+.opt{display:block;width:100%;text-align:left;margin:10px 0 0;padding:16px 16px;min-height:60px;background:var(--card);border:2px solid var(--bd);border-radius:12px;font-size:1.02rem;font-weight:600;line-height:1.5}
+.opt small{display:block;font-weight:400;color:var(--mu);font-size:.85rem;margin-top:2px}
+.opt:active,.opt.on{border-color:var(--pri);background:var(--pb)}
+.opt.on::before{content:"✔ ";color:var(--pri)}
+.row{display:flex;gap:8px;margin-top:14px}
+.btn{flex:1;padding:14px;border-radius:10px;border:1px solid var(--bd);background:var(--card);font-weight:600;min-height:52px}
+.btn.p{background:var(--pri);border-color:var(--pri);color:#fff}
+@media (prefers-color-scheme:dark){.btn.p{color:#0b1420}}
+.help{margin:10px 0 0}
+.hb{background:none;border:1px solid var(--pri);color:var(--pri);border-radius:999px;padding:6px 14px;font-size:.9rem;font-weight:600;min-height:40px}
+.hbox{display:none;margin-top:10px;background:var(--pb);border-radius:10px;padding:12px;font-size:.93rem;line-height:1.75}
+.hbox.show{display:block}
+.step{color:var(--mu);font-size:.85rem}
+.sec{margin:20px 0 6px;font-weight:700;font-size:1.02rem;border-left:5px solid var(--pri);padding-left:10px}
+.f{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin:10px 0}
+.f h3{font-size:.98rem;margin:0 0 6px;line-height:1.55}
+.f p{margin:4px 0;font-size:.95rem;line-height:1.7}
+.tag{display:inline-block;padding:2px 10px;border-radius:6px;font-size:.82rem;font-weight:700;margin-right:6px;white-space:nowrap}
+.t-yes{background:var(--okb);color:var(--ok)}.t-no{background:var(--nob);color:var(--no)}
+.t-ask{background:var(--wnb);color:var(--wn)}.t-me{background:var(--meb);color:var(--me)}
+.box{font-family:inherit}
+ul{margin:6px 0;padding-left:1.3em}li{margin:3px 0}
+.ref{font-size:.85rem;color:var(--mu);word-break:break-all}
+.ref a{color:var(--pri)}
+table{border-collapse:collapse;width:100%;font-size:.85rem}td,th{border:1px solid var(--bd);padding:6px;text-align:left;vertical-align:top}
+.wrap{overflow-x:auto}
+.fw{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--bd);background:#fff;margin:10px 0}.fw svg{display:block;width:800px;height:auto}
+.lb{display:block;font-size:.88rem;color:var(--mu);margin-top:8px}.inp{width:100%;font:inherit;font-size:1rem;padding:11px 12px;border:2px solid var(--bd);border-radius:10px;background:var(--card);color:var(--tx);margin:4px 0 6px}.inp:focus{border-color:var(--pri);outline:none}details>summary{font-weight:700;cursor:pointer;min-height:40px;display:flex;align-items:center}
+@media print{details,.noprint{display:none!important}.fw{overflow:visible;border:0}.fw svg{width:100%}body{background:#fff;color:#000;font-size:13px}.noprint{display:none!important}.f,.card{break-inside:avoid;border-color:#999}.tag{border:1px solid #666;background:#fff!important;color:#000!important}}
+</style>
+</head>
+<body>
+<main>
+<p class="noprint" style="margin:0 0 8px;font-size:.9rem"><a href="index.html" style="color:var(--pri)">← 年末調整ガイドのトップへ</a></p>
+<h1>基礎控除・配偶者控除等申告書 書き方ガイド</h1>
+<p class="sub">令和8年分の年末調整で使う「基礎控除・配偶者控除等・特定親族特別控除・所得金額調整控除」申告書の書き方が分かります。</p>
+<div class="notice">国税庁の公式ツールではありません。最終判断は、会社の担当者または税務署に確認してください。入力した内容はこの端末の中だけで使い、どこにも送らず、保存もしません（画面を閉じると消えます）。氏名・住所・マイナンバーは入力しません。</div>
+<div id="app"></div>
+<hr style="border:0;border-top:1px solid var(--bd);margin:26px 0 12px">
+<div class="ref">
+<p><b>このアプリが使っている基準</b>（国税庁の資料で 2026年12月2日に確認・令和8年(2026年)分）</p>
+<div class="wrap"><table>
+<tr><th>基礎控除（あなたの合計所得）</th><th>控除額</th></tr>
+<tr><td>489万円以下／655万円以下／2,350万円以下</td><td>104万円／67万円／62万円</td></tr>
+<tr><td>2,350万円超2,400万円以下／〜2,450万円／〜2,500万円</td><td>48万円／32万円／16万円（2,500万円超はなし）</td></tr>
+<tr><th>配偶者</th><th>条件</th></tr>
+<tr><td>配偶者控除</td><td>あなたの合計所得1,000万円以下、配偶者の合計所得62万円以下（最高38万円、70歳以上は最高48万円）</td></tr>
+<tr><td>配偶者特別控除</td><td>配偶者の合計所得62万円超133万円以下（最高38万円、段階的に減る）</td></tr>
+<tr><td>特定親族特別控除</td><td>19〜22歳、所得62万円超123万円以下（最高63万円、段階的に減る）</td></tr>
+<tr><td>所得金額調整控除</td><td>給与収入850万円超で、特別障害者・23歳未満の扶養親族などがいる人（最高15万円）</td></tr>
+</table></div>
+<p>給与だけの人の目安（国税庁の表）：年収136万円＝所得62万円、年収169万円＝所得95万円、年収1,095万円＝所得900万円。</p>
+<p><b>参照元（国税庁）</b></p>
+<p>・令和8年分 各種控除について（給与所得者用）・各種申告書の記載例<br><a href="https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/301.pdf" target="_blank" rel="noopener noreferrer">https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/301.pdf</a></p>
+<p>・令和8年度改正のあらまし（給与所得控除・基礎控除など）<br><a href="https://www.nta.go.jp/publication/pamph/gensen/2026kaisei.pdf" target="_blank" rel="noopener noreferrer">https://www.nta.go.jp/publication/pamph/gensen/2026kaisei.pdf</a></p>
+<p>・年末調整がよくわかるページ<br><a href="https://www.nta.go.jp/users/gensen/nencho/index.htm" target="_blank" rel="noopener noreferrer">https://www.nta.go.jp/users/gensen/nencho/index.htm</a></p>
+<p>制度や金額は毎年変わります。使う前に、上のページで最新の内容を確認してください。</p>
+</div>
+</main>
+<script>
+"use strict";
+var ans=[],sel=[],app=document.getElementById("app");
+var YN=function(a,b){return [[a||"はい","y"],[b||"いいえ","n"]];};
+var CALC=["金額を入力して調べる","calc","<small>年収などを入れると、所得を自動で計算します</small>"];
+var RED="#d0021b",KK="#222",GR="#7b8089",LG="#eceff3";
+var FV={};
+function G(k){for(var i=ans.length-1;i>=0;i--)if(ans[i][0]===k)return ans[i][1];}
+function GX(k){for(var i=ans.length-1;i>=0;i--)if(ans[i][0]===k)return ans[i][2];}
+function Q(k,q,help,opts,multi){return{k:k,q:q,help:help,opts:opts,multi:multi};}
+function el(h){var d=document.createElement("div");d.innerHTML=h;return d;}
+function nm(v){v=String(v||"").replace(/[０-９]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[^0-9]/g,"");return v?parseInt(v,10):0;}
+function cm(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,",");}
+function yen(n){return cm(Math.round(n))+"円";}
+function salInc(R){
+  if(R<=0)return{i:0,f:"給与の収入がないので 0円"};
+  if(R<741000)return{i:0,f:"年収 "+yen(R)+" は74万1,000円未満なので、給与の所得は 0円"};
+  if(R<2191000)return{i:R-740000,f:"年収 "+yen(R)+" － 74万円 ＝ "+yen(R-740000)};
+  if(R<2193000)return{i:1451000,f:"年収 "+yen(R)+"：国税庁の表で 1,451,000円"};
+  if(R<2196000)return{i:1453000,f:"年収 "+yen(R)+"：国税庁の表で 1,453,000円"};
+  if(R<2200000)return{i:1456000,f:"年収 "+yen(R)+"：国税庁の表で 1,456,000円"};
+  var B=Math.floor(R/4000)*1000,i,e;
+  if(R<3600000){i=B*2.8-80000;e="年収を4,000円ごとに区切った額 "+yen(B)+" × 2.8 － 8万円";}
+  else if(R<6600000){i=B*3.2-440000;e="年収を4,000円ごとに区切った額 "+yen(B)+" × 3.2 － 44万円";}
+  else if(R<8500000){i=R*0.9-1100000;e="年収 × 0.9 － 110万円";}
+  else{i=R-1950000;e="年収 － 195万円";}
+  i=Math.floor(i);
+  return{i:i,f:"年収 "+yen(R)+"："+e+" ＝ "+yen(i)};
+}
+function penInc(R,old){
+  if(R<=0)return{i:0,f:"年金の収入がないので 0円"};
+  var d,e;
+  if(old&&R<=3300000){d=1100000;e="65歳以上で330万円以下は一律110万円";}
+  else if(!old&&R<=1300000){d=600000;e="65歳未満で130万円以下は一律60万円";}
+  else if(R<=4100000){d=R*0.25+275000;e="年金収入×25％＋27.5万円";}
+  else if(R<=7700000){d=R*0.15+685000;e="年金収入×15％＋68.5万円";}
+  else{d=R*0.05+1455000;e="年金収入×5％＋145.5万円";}
+  d=Math.floor(d);var i=Math.max(0,R-d);
+  return{i:i,f:"年金収入 "+yen(R)+" － 公的年金等控除 "+yen(d)+"（"+e+"）＝ "+yen(i)};
+}
+function render(){
+  var q=nextQ();window.scrollTo(0,0);
+  if(!q){app.innerHTML="";app.appendChild(result());return;}
+  sel=[];
+  var c=el('<div class="step">質問 '+(ans.length+1)+'</div><h2>'+q.q+'</h2>'
+    +'<div class="help"><button class="hb" type="button" aria-expanded="false">？ 説明</button><div class="hbox">'+q.help+'</div></div><div class="os"></div><div class="row noprint"></div>');
+  var hb=c.querySelector(".hb"),hx=c.querySelector(".hbox");
+  hb.onclick=function(){var s=hx.classList.toggle("show");hb.setAttribute("aria-expanded",s);};
+  var os=c.querySelector(".os");
+  q.opts.forEach(function(o){
+    var b=document.createElement("button");b.type="button";b.className="opt";b.innerHTML=o[0]+(o[2]||"");
+    b.onclick=function(){
+      if(q.multi){var j=sel.indexOf(o[1]);if(j<0){sel.push(o[1]);b.classList.add("on");}else{sel.splice(j,1);b.classList.remove("on");}}
+      else if(o[1]==="calc"){calcScreen(q);}else{ans.push([q.k,o[1]]);render();}
+    };os.appendChild(b);
+  });
+  var row=c.querySelector(".row");
+  if(ans.length){var bk=document.createElement("button");bk.type="button";bk.className="btn";bk.textContent="戻る";bk.onclick=function(){ans.pop();render();};row.appendChild(bk);}
+  if(q.multi){var nx=document.createElement("button");nx.type="button";nx.className="btn p";nx.textContent="次へ（当てはまらない場合もこのボタン）";nx.onclick=function(){ans.push([q.k,sel.slice()]);render();};row.appendChild(nx);}
+  app.innerHTML="";app.appendChild(c);
+}
+function X(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+function T(x,y,t,z,c,o){o=o||{};return '<text x="'+x+'" y="'+y+'" font-size="'+z+'" fill="'+(c||KK)+'"'+(o.b?' font-weight="700"':'')+(o.a?' text-anchor="'+o.a+'"':'')+'>'+X(t)+'</text>';}
+function Rc(x,y,w,h,c,sw,f){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+(f||"none")+'" stroke="'+(c||"none")+'" stroke-width="'+(sw||1)+'"/>';}
+function Ln(a,b,c,e,col,sw){return '<line x1="'+a+'" y1="'+b+'" x2="'+c+'" y2="'+e+'" stroke="'+col+'" stroke-width="'+(sw||1)+'"/>';}
+function Cl(x,y,w,h){return Rc(x,y,w,h,KK,1);}
+function Nd(x,y,w,h){return Rc(x+3,y+3,w-6,h-6,RED,1.8);}
+function Sl(x,y,w,h){return Ln(x+3,y+h-3,x+w-3,y+3,GR,1);}
+function Ov(cx,cy,rx,ry){return '<ellipse cx="'+cx+'" cy="'+cy+'" rx="'+rx+'" ry="'+ry+'" fill="none" stroke="'+RED+'" stroke-width="2"/>';}
+function Mk(x,y){return '<path d="M'+(x+2)+' '+(y-5)+' L'+(x+5)+' '+(y-1)+' L'+(x+12)+' '+(y-14)+'" fill="none" stroke="'+RED+'" stroke-width="2.4"/>';}
+function Ck(x,y,on,lab){return Rc(x,y-11,12,12,KK,1)+(on?Mk(x,y):"")+(lab?T(x+17,y,lab,11):"");}
+function Band(x,y,w,t){return Rc(x,y,w,22,KK,1,LG)+T(x+6,y+15,t,12,KK,{b:1});}
+function Hd(x,y,w,h,t){return Cl(x,y,w,h)+T(x+w/2,y+h/2+4,t,10,KK,{a:"middle"});}
+function Tx(x,y,w,h,v,z){
+  if(!v)return "";z=z||13;var iw=w-14,out,i,k;
+  for(;;){
+    var cap=iw/z;out=[];var cur="",cw=0;
+    for(i=0;i<v.length;i++){var ww=v.charCodeAt(i)<256?0.55:1;if(cw+ww>cap&&cur){out.push(cur);cur="";cw=0;}cur+=v[i];cw+=ww;}
+    out.push(cur);
+    if(out.length*z*1.25<=h-6||z<=7)break;z-=1;
+  }
+  var t="";for(k=0;k<out.length;k++)t+=T(x+7,y+3+z+k*z*1.25,out[k],z,RED);
+  return t;
+}
+function ivt(key,cv){var t=FV[key];if(t)return t;return cv===undefined?"":yen(cv);}
+function Fld(x,y,w,h,lab,m,key){return Cl(x,y,w,h)+T(x+5,y+13,lab,10)+(m==="n"?Nd(x,y+13,w,h-13)+(key?Tx(x,y+13,w,h-13,FV[key]):T(x+9,y+h-9,"自分で書く（マイナンバーは入力できません）",9,GR)):T(x+w/2,y+h-13,"会社が記入する欄",11,GR,{a:"middle"}));}
+function wrap(inner){return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1131" width="800" height="1131" font-family="Hiragino Sans,Yu Gothic UI,Noto Sans JP,Meiryo,sans-serif">'+Rc(0,0,800,1131,null,0,"#fff")+inner+'</svg>';}
+function prep(sv,cb){
+  var J=[],P=[],k=0;
+  (function nx(){
+    if(k>=sv.length){try{cb(J,P,mkPdf(J));}catch(e){cb(null,P,null);}return;}
+    var im=new Image();
+    im.onload=function(){try{var c=document.createElement("canvas");c.width=1600;c.height=2262;var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,1600,2262);x.drawImage(im,0,0,1600,2262);J.push(b64(c.toDataURL("image/jpeg",0.92)));P.push(c.toDataURL("image/png"));k++;nx();}catch(e){cb(null,P,null);}};
+    im.onerror=function(){cb(null,P,null);};
+    im.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(sv[k]);
+  })();
+}
+function b64(u){var s=atob(u.split(",")[1]),a=new Uint8Array(s.length);for(var i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a;}
+function mkPdf(jp){
+  var enc=new TextEncoder(),parts=[],off=[],len=0,N=2+3*jp.length,kids=[];
+  function P(x){if(typeof x==="string")x=enc.encode(x);parts.push(x);len+=x.length;}
+  function O(n,d,s){off[n]=len;P(n+" 0 obj\n"+d+"\n");if(s){P("stream\n");P(s);P("\nendstream\n");}P("endobj\n");}
+  P("%PDF-1.4\n");
+  jp.forEach(function(_,i){kids.push((3+3*i)+" 0 R");});
+  O(1,"<< /Type /Catalog /Pages 2 0 R >>");
+  O(2,"<< /Type /Pages /Kids ["+kids.join(" ")+"] /Count "+jp.length+" >>");
+  jp.forEach(function(b,i){
+    var p=3+3*i,c="q 595 0 0 842 0 0 cm /Im0 Do Q";
+    O(p,"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /XObject << /Im0 "+(p+2)+" 0 R >> >> /Contents "+(p+1)+" 0 R >>");
+    O(p+1,"<< /Length "+c.length+" >>",c);
+    O(p+2,"<< /Type /XObject /Subtype /Image /Width 1600 /Height 2262 /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length "+b.length+" >>",b);
+  });
+  var xp=len,x="xref\n0 "+(N+1)+"\n0000000000 65535 f \n";
+  for(var n=1;n<=N;n++)x+=("0000000000"+off[n]).slice(-10)+" 00000 n \n";
+  P(x+"trailer\n<< /Size "+(N+1)+" /Root 1 0 R >>\nstartxref\n"+xp+"\n%%EOF");
+  return new Blob(parts,{type:"application/pdf"});
+}
+function row(tag,t,h){
+  var m={yes:["t-yes","書く"],no:["t-no","書かなくてよい"],ask:["t-ask","会社に確認"],me:["t-me","自分で書く"]}[tag];
+  return '<div class="f"><h3><span class="tag '+m[0]+'">'+m[1]+'</span>'+t+'</h3><p>'+h+'</p></div>';
+}
+
+var YR="令和8年(2026年)";
+var TI=[["489万円以下",1040000],["489万円超 655万円以下",670000],["655万円超 900万円以下（Ａ）",620000],["900万円超 950万円以下（Ｂ）",620000],["950万円超 1,000万円以下（Ｃ）",620000],["1,000万円超 2,350万円以下",620000],["2,350万円超 2,400万円以下",480000],["2,400万円超 2,450万円以下",320000],["2,450万円超 2,500万円以下",160000]];
+function tierIdx(H){return H<=4890000?0:H<=6550000?1:H<=9000000?2:H<=9500000?3:H<=10000000?4:H<=23500000?5:H<=24000000?6:H<=24500000?7:H<=25000000?8:-1;}
+function kisoAmt(H){var t=tierIdx(H);return t<0?0:TI[t][1];}
+function catI(H){return H<=9000000?"A":H<=9500000?"B":H<=10000000?"C":"";}
+var SPT=[[1000000,[360000,240000,120000]],[1050000,[310000,210000,110000]],[1100000,[260000,180000,90000]],[1150000,[210000,140000,70000]],[1200000,[160000,110000,60000]],[1250000,[110000,80000,40000]],[1300000,[60000,40000,20000]],[1330000,[30000,20000,10000]]];
+function spAmt(cat,H,old){var i={A:0,B:1,C:2}[cat],k;if(H<=620000)return(old?[480000,320000,160000]:[380000,260000,130000])[i];if(H<=950000)return[380000,260000,130000][i];for(k=0;k<SPT.length;k++)if(H<=SPT[k][0])return SPT[k][1][i];return 0;}
+var TRT=[[850000,630000],[900000,610000],[950000,510000],[1000000,410000],[1050000,310000],[1100000,210000],[1150000,110000],[1200000,60000],[1230000,30000]];
+function trAmt(H){var k;if(H<=620000)return 0;for(k=0;k<TRT.length;k++)if(H<=TRT[k][0])return TRT[k][1];return 0;}
+function spH(){var c=G("spInc");return c==="Z"?0:c==="S"?GX("spInc").H:null;}
+function adjCond(){var f=G("fam")||[],h=spH();return f.indexOf("sd")>=0||f.indexOf("u23")>=0||f.indexOf("fsd")>=0||(G("sp")==="y"&&G("spLive")==="y"&&h!==null&&h<=620000&&G("spDis")==="s");}
+
+function nextQ(){
+  var sp=G("sp"),h,f;
+  if(sp===undefined)return Q("sp","配偶者（夫・妻）はいますか？","この申告書は、年末調整で「基礎控除」「配偶者控除」などを受けるための紙です。基礎控除は全員が書きます。配偶者がいる人は、配偶者控除等の欄も書くことがあります。結婚の届出をしている相手がいれば「いる」です。",[["いる","y"],["いない","n"]]);
+  if(sp==="y"){
+    if(G("spLive")===undefined)return Q("spLive","配偶者と、生活費はいっしょですか？","お財布が同じか、別居でも生活費を送っていれば「はい」です。",YN());
+    if(G("spLive")==="y"){
+      if(G("spInc")===undefined)return Q("spInc","配偶者の今年1年間の収入（見込み）は？","配偶者控除の額は、配偶者の「所得」の大きさで変わります。収入を入れると、所得を自動で計算します。",[CALC,["働いていない（収入なし）","Z"],["わからない","U"]]);
+      h=spH();
+      if(h!==null&&h<=620000){
+        if(G("spOld")===undefined)return Q("spOld","配偶者は、70歳以上（昭和32年（1957年）1月1日以前に生まれた人）ですか？","70歳以上の配偶者（老人控除対象配偶者）は、控除額が大きくなります。",[["70歳以上","y"],["70歳未満","n"]]);
+        if(G("spDis")===undefined)return Q("spDis","配偶者は、特別障害者（重い障害のある人）ですか？","身体障害者手帳の1級・2級など、重い障害のある人です。年収が850万円を超える人の「所得金額調整控除」に関係します。",[["特別障害者ではない","n"],["特別障害者である","s"],["わからない","U"]]);
+      }
+    }
+  }
+  if(G("fam")===undefined)return Q("fam","当てはまる家族・あなた自身はいますか？（いくつでも）","① あなた自身が特別障害者、② 23歳未満の扶養親族、③ 特別障害者の扶養親族は、年収が850万円を超える人の「所得金額調整控除」に関係します。年収850万円以下の人は、①〜③は選ばなくて大丈夫です。④の19〜22歳の家族は、「特定親族特別控除申告書」に関係します。",
+    [["あなた自身が特別障害者","sd"],["23歳未満の家族（平成16年（2004年）1月2日以後生まれ）で、所得62万円以下（給与だけなら年収136万円以下）","u23"],["特別障害者の家族（所得62万円以下）","fsd"],["19〜22歳の家族で、所得62万円超123万円以下（給与だけなら年収136万円超197万円以下）","tr"]],true);
+  f=G("fam")||[];
+  if(f.indexOf("tr")>=0&&G("trInc")===undefined)return Q("trInc","19〜22歳の家族（特定親族）の今年1年間の収入（見込み）は？","特定親族特別控除の額は、その家族の「所得」の大きさで変わります（62万円超123万円以下の範囲）。収入を入れると、所得を自動で計算します。",[CALC,["わからない","U"]]);
+  if(G("inc")===undefined)return Q("inc","あなた自身の今年1年間の収入（見込み）は？","基礎控除の額は、あなたの「合計所得」で決まります。年収が850万円を超えるときは、金額を入れて自動で計算してください。給与だけで年収が665万円以下の人は、下のボタンで進めます。",
+    [CALC,["年収665万円以下（給与だけの場合）","L1","<small>基礎控除は104万円</small>"],["年収665万円超850万円以下（給与だけの場合）","L2","<small>基礎控除は67万円</small>"],["わからない","U"]]);
+  return null;
+}
+
+function judgeX(kind,H){
+  if(kind==="m"){var k=kisoAmt(H);return["M",k?"合計所得は "+yen(H)+"。基礎控除は "+yen(k)+" です"+(catI(H)?"（配偶者控除などの区分Ⅰ：" +catI(H)+"）":"（合計所得が1,000万円を超えるため、配偶者控除は受けられません）")+"。":"合計所得が2,500万円を超えるため、基礎控除は受けられません。"];}
+  if(kind==="s")return["S",H<=620000?"62万円以下です。配偶者控除の対象になる範囲です。":H<=950000?"62万円超95万円以下です。配偶者特別控除の範囲です。":H<=1330000?"95万円超133万円以下です。配偶者特別控除の範囲です（所得が多いほど控除額は減ります）。":"133万円を超えるため、配偶者控除・配偶者特別控除は受けられません。"];
+  return["T",H<=620000?"62万円以下なら、扶養控除（扶養控除等申告書）の対象です。この申告書は使いません。":H<=1230000?"62万円超123万円以下です。特定親族特別控除の範囲です（控除額 "+yen(trAmt(H))+"）。":"123万円を超えるため、特定親族特別控除は受けられません。"];
+}
+function calcScreen(q){
+  var kind=q.k==="spInc"?"s":q.k==="trInc"?"f":"m";
+  var who=kind==="s"?"配偶者":kind==="f"?"19〜22歳の家族（特定親族）":"あなた";
+  var base=kind==="m"?"・合計所得が489万円以下 → 基礎控除104万円、655万円以下 → 67万円、2,350万円以下 → 62万円（それより多いと少なくなり、2,500万円を超えるとなし）":kind==="s"?"・62万円以下 → 配偶者控除<br>・62万円超133万円以下 → 配偶者特別控除（所得が多いほど控除額は減ります）<br>・133万円超 → 対象外":"・62万円超123万円以下 → 特定親族特別控除（所得が多いほど控除額は減ります）<br>・62万円以下 → 扶養控除の対象（扶養控除等申告書）";
+  var adjP=kind==="m"?'<p style="margin:6px 0"><b>⑤ 所得金額調整控除</b><br>年収が850万円を超え、特別障害者や23歳未満の扶養親族がいる場合は、（年収－850万円）×10％を、①からさらに引きます（年収1,000万円まで、最高15万円）。'+(adjCond()?'あなたは、この対象に当てはまります。':'あなたは、この対象には当てはまりません。')+'</p>':"";
+  window.scrollTo(0,0);
+  var c=el('<div class="step">収入から所得を計算します（'+who+'）</div><h2>'+YR+'の見込み収入を入れてください</h2>'
+  +'<div class="card"><b>計算のしかた</b><p style="margin:6px 0">控除の額は、「年収」ではなく「所得」で決まります。所得は、収入から「引ける金額」を引いたあとの金額です。次の順で、自動で計算します。</p>'
+  +'<p style="margin:6px 0"><b>① 給与の所得</b>（パート・アルバイトを含む）<br>年収が74万1,000円未満 → 0円<br>74万1,000円以上219万1,000円未満 → 年収 － 74万円<br>それより多い → 国税庁の「給与所得の計算欄」の式で計算します（例：220万円以上360万円未満は、年収を4,000円ごとに区切った額×2.8－8万円）。</p>'
+  +'<p style="margin:6px 0"><b>② 年金の所得</b><br>年金収入 － 公的年金等控除（65歳未満は130万円以下で60万円、65歳以上は330万円以下で110万円）</p>'
+  +'<p style="margin:6px 0"><b>③ そのほか</b>（事業・不動産など）<br>収入から経費を引いたあとの「所得」の金額を、そのまま入れます。</p>'+adjP
+  +'<p style="margin:6px 0"><b>④ 合計所得 ＝ ① ＋ ② ＋ ③</b>'+(kind==="m"?'（⑤がある人は、①から引いたあと）':'')+'<br>これを、次の基準と比べます。<br>'+base+'</p>'
+  +'<p class="sub" style="margin:6px 0 0">非課税の通勤手当は年収に入れません。ほかの会社にも給与がある人は、合計の年収を入れます。特別な控除（特定支出控除など）がある人は、会社に確認してください。</p></div>'
+  +'<label class="lb">給与の年収（円）<input class="inp" id="c1" inputmode="numeric" autocomplete="off" placeholder="例：1,200,000"></label>'
+  +'<label class="lb">年金の年収（円）<input class="inp" id="c2" inputmode="numeric" autocomplete="off" placeholder="例：1,000,000"></label>'
+  +'<label class="lb"><input type="checkbox" id="c4"> 年金をもらっている人は65歳以上</label>'
+  +'<label class="lb">そのほかの所得（円）<input class="inp" id="c3" inputmode="numeric" autocomplete="off" placeholder="ない場合は空のまま"></label>'
+  +'<div class="row noprint"><button class="btn" id="cb" type="button">戻る</button><button class="btn p" id="go" type="button">計算する</button></div><div id="cr"></div>');
+  c.querySelector("#cb").onclick=function(){render();};
+  c.querySelector("#go").onclick=function(){
+    var R=nm(c.querySelector("#c1").value),P=nm(c.querySelector("#c2").value),O=nm(c.querySelector("#c3").value),old=c.querySelector("#c4").checked;
+    var a=salInc(R),adj=0,l5="";
+    if(kind==="m"&&R>8500000&&adjCond()){adj=Math.min(150000,Math.ceil((Math.min(R,10000000)-8500000)*0.1));l5='<p style="margin:6px 0">⑤ 所得金額調整控除：（年収 '+yen(Math.min(R,10000000))+' － 850万円）× 10％ ＝ '+yen(adj)+'<br>給与の所得 '+yen(a.i)+' － '+yen(adj)+' ＝ '+yen(a.i-adj)+'</p>';}
+    var sal=Math.max(0,a.i-adj),b=penInc(P,old),H=sal+b.i+O,j=judgeX(kind,H),cr=c.querySelector("#cr");
+    cr.innerHTML='<div class="card" style="margin-top:12px"><b>計算の結果</b><p style="margin:6px 0">① 給与の所得：'+a.f+'</p><p style="margin:6px 0">② 年金の所得：'+b.f+'</p><p style="margin:6px 0">③ そのほかの所得：'+yen(O)+'</p>'+l5+'<p style="margin:6px 0"><b>④ 合計所得 ＝ '+yen(sal)+' ＋ '+yen(b.i)+' ＋ '+yen(O)+' ＝ '+yen(H)+'</b></p><p style="margin:6px 0">判定：'+j[1]+'</p><p class="sub" style="margin:6px 0 0">目安の計算です。会社の計算と数円〜数百円ずれることがあります。</p></div><div class="row noprint"><button class="btn p" id="ok" type="button">この結果で進む</button></div>';
+    cr.querySelector("#ok").onclick=function(){ans.push([q.k,j[0],{H:H,R:R,P:P,O:O,sal:sal,pen:b.i,adj:adj}]);render();};
+  };
+  app.innerHTML="";app.appendChild(c);
+}
+
+function RS(){
+  var fam=G("fam")||[],im=G("inc"),ix=im==="M"?GX("inc"):null,o={};
+  o.im=im;o.R=ix?ix.R:undefined;o.mv=ix?{R:ix.R,sal:ix.sal,oth:ix.pen+ix.O,H:ix.H}:null;
+  o.ti=im==="L1"?0:im==="L2"?1:ix?tierIdx(ix.H):null;
+  o.kiso=im==="L1"?1040000:im==="L2"?670000:ix?kisoAmt(ix.H):undefined;
+  o.cat=(im==="L1"||im==="L2")?"A":ix?catI(ix.H):"";
+  o.sp=G("sp")==="y";o.spLive=G("spLive")==="y";
+  var si=G("spInc"),sx=si==="S"?GX("spInc"):null;
+  o.hs=si==="Z"?0:sx?sx.H:null;
+  o.sv=sx?{R:sx.R,sal:sx.sal,oth:sx.pen+sx.O,H:sx.H}:(si==="Z"?{R:0,sal:0,oth:0,H:0}:null);
+  o.old=G("spOld")==="y";
+  o.c2=o.hs===null?0:o.hs<=620000?(o.old?1:2):o.hs<=950000?3:o.hs<=1330000?4:0;
+  o.spOK=o.sp&&o.spLive&&o.c2>0&&!!o.cat;
+  o.spAmt=o.spOK?spAmt(o.cat,o.hs,o.old):0;
+  o.tr=fam.indexOf("tr")>=0;var ti=G("trInc"),tx=ti==="T"?GX("trInc"):null;
+  o.tv=tx?{R:tx.R,sal:tx.sal,oth:tx.pen+tx.O,H:tx.H}:null;o.ht=tx?tx.H:null;
+  o.trOK=o.ht!==null&&o.ht>620000&&o.ht<=1230000;o.trAmt=o.trOK?trAmt(o.ht):0;
+  o.f={sd:fam.indexOf("sd")>=0,u23:fam.indexOf("u23")>=0,fsd:fam.indexOf("fsd")>=0,spsd:o.sp&&o.spLive&&o.hs!==null&&o.hs<=620000&&G("spDis")==="s"};
+  o.adjOn=o.R!==undefined&&o.R>8500000&&(o.f.sd||o.f.u23||o.f.fsd||o.f.spsd);
+  o.adj=o.adjOn?ix.adj:0;
+  var n=[];
+  if(im==="U")n.push("あなたの収入が「わからない」です。基礎控除の額は、会社に確認してください。");
+  if(o.sp&&o.spLive&&o.hs===null)n.push("配偶者の収入が「わからない」です。配偶者控除などは、会社に確認してください。");
+  if(o.sp&&o.spLive&&G("spDis")==="U")n.push("配偶者の障害の有無が「わからない」です。会社に確認してください。");
+  if(o.tr&&o.ht===null)n.push("19〜22歳の家族の収入が「わからない」です。特定親族特別控除は、会社に確認してください。");
+  if(o.sp&&o.spLive&&o.hs!==null&&o.hs>1330000)n.push("配偶者の合計所得が133万円を超えるため、配偶者控除・配偶者特別控除は受けられません。");
+  if(o.sp&&o.spLive&&o.hs!==null&&o.c2>0&&!o.cat&&im!=="U")n.push("あなたの合計所得が1,000万円を超えるため、配偶者控除・配偶者特別控除は受けられません。");
+  if(o.sp&&!o.spLive)n.push("配偶者と生活費がいっしょでない場合は、配偶者控除等は受けられないことが多いです。会社に確認してください。");
+  if(o.sp)n.push("夫婦がおたがいに、配偶者特別控除を受けることはできません。");
+  if(o.kiso===0)n.push("合計所得が2,500万円を超えるため、基礎控除は受けられません。");
+  o.notes=n;
+  return o;
+}
+
+function ctab(y,v){
+  var s=Hd(20,y,260,22,"所得の種類")+Hd(280,y,240,22,"収入金額")+Hd(520,y,260,22,"所得金額"),rows=["⑴ 給与所得","⑵ 給与所得以外の所得の合計額","合計（⑴と⑵の合計額）"],i,yy;
+  for(i=0;i<3;i++){
+    yy=y+22+i*30;s+=Cl(20,yy,260,30)+Cl(280,yy,240,30)+Cl(520,yy,260,30)+T(26,yy+19,rows[i],11,KK,{b:i===2?1:0});
+    if(v){
+      if(i===0)s+=T(512,yy+20,cm(v.R)+"円",13,RED,{a:"end"})+T(772,yy+20,cm(v.sal)+"円",13,RED,{a:"end"});
+      else if(i===1)s+=Sl(280,yy,240,30)+T(772,yy+20,cm(v.oth)+"円",13,RED,{a:"end"});
+      else s+=T(772,yy+20,cm(v.H)+"円",14,RED,{a:"end",b:1});
+    }else s+=(i===1?Sl(280,yy,240,30):Nd(280,yy,240,30))+Nd(520,yy,260,30);
+  }
+  return s;
+}
+
+function pg1(o){
+  var s="",L=20,f=o.f,k,yy,rq;
+  s+=T(400,30,YR+"分　給与所得者の基礎控除申告書 兼 給与所得者の配偶者控除等申告書",14,KK,{a:"middle",b:1})+T(400,48,"兼 給与所得者の特定親族特別控除申告書 兼 所得金額調整控除申告書",14,KK,{a:"middle",b:1});
+  s+=T(400,64,"記入イメージです。公式の様式とは異なります。実際は会社の用紙に書き写してください。",10.5,GR,{a:"middle"});
+  s+=Rc(L,75,12,12,RED,1.8)+T(L+17,85,"赤い枠＝自分で書く欄",11)+T(200,85,"赤い文字",11,RED,{b:1})+T(252,85,"＝記入内容",11)+Sl(350,73,40,16)+T(396,85,"斜線＝書かなくてよい欄",11);
+  s+=Fld(L,94,300,44,"所轄税務署長","n","zm")+Fld(320,94,460,44,"給与の支払者の名称・法人番号・所在地","c");
+  s+=Fld(L,138,380,44,"あなたの氏名","n","nm")+Fld(400,138,380,44,"あなたの住所又は居所","n","ad");
+  s+=Band(L,194,760,"◆ 給与所得者の基礎控除申告書 ◆");
+  s+=T(L+4,232,"あなたの本年中の合計所得金額の見積額の計算",11,KK,{b:1});
+  s+=ctab(238,o.mv);
+  s+=T(L+4,368,"控除額の計算　判定（当てはまる□に✔）",11,KK,{b:1});
+  s+=Cl(L,374,760,146);
+  TI.forEach(function(t,i){s+=Ck(i<5?30:410,398+(i<5?i:i-5)*26,o.ti===i,t[0]+" → "+(t[1]/10000)+"万円");});
+  s+=Cl(L,530,380,44)+T(L+6,544,"基礎控除の額",10)+(o.kiso!==undefined?T(390,566,cm(o.kiso)+"円",16,RED,{a:"end",b:1}):Nd(L,544,380,30));
+  s+=Cl(400,530,380,44)+T(406,544,"区分Ⅰ（配偶者控除等を受ける人だけ書く）",10)+(o.sp&&o.cat?T(770,566,o.cat,18,RED,{a:"end",b:1}):Sl(400,530,380,44));
+  s+=Band(L,590,760,"◆ 所得金額調整控除申告書 ◆");
+  s+=T(L+4,624,"年末調整の対象になる給与の収入金額が850万円以下の人は、書かなくてよい申告書です。",10,GR);
+  rq=[["あなた自身が特別障害者",f.sd],["同一生計配偶者が特別障害者",f.spsd],["扶養親族が特別障害者",f.fsd],["扶養親族が年齢23歳未満（平16.1.2以後生）",f.u23]];
+  s+=Cl(L,630,760,112);
+  rq.forEach(function(r,i){s+=Ck(30,654+i*26,o.adjOn&&r[1],r[0]);});
+  if(!o.adjOn)s+=Sl(L,630,760,112);
+  var need=o.adjOn&&(f.u23||f.fsd||f.spsd),needS=o.adjOn&&(f.sd||f.fsd||f.spsd);
+  s+=Cl(L,750,760,56)+T(L+5,763,"☆ 扶養親族等（氏名・生年月日・所得の見積額など）",10)+(need?Nd(L,763,760,43)+Tx(L,763,760,43,FV.un,11):Sl(L,750,760,56));
+  s+=Cl(L,810,760,48)+T(L+5,823,"★ 特別障害者に該当する事実（手帳の種類・等級・交付日など）",10)+(needS?Nd(L,823,760,35)+Tx(L,823,760,35,FV.uh,11):Sl(L,810,760,48));
+  if(o.adjOn)s+=T(L+4,878,"参考：所得金額調整控除の額（会社が計算します）　"+cm(o.adj)+"円",11,RED,{b:1});
+  s+=Band(L,894,760,"確認しておくこと");
+  var ms=o.notes.length?o.notes:["特にありません。"];
+  ms.slice(0,8).forEach(function(t,i){s+=T(L+6,930+i*22,"・"+t,10.5);});
+  s+=T(400,1110,"国税庁の公式ツールではありません。最終判断は、会社の担当者または税務署に確認してください。",10,GR,{a:"middle"});
+  return s;
+}
+function pg2(o){
+  var s="",L=20,c4=o.spOK;
+  s+=T(400,34,YR+"分　基礎控除申告書 兼 配偶者控除等申告書 兼 特定親族特別控除申告書 兼 所得金額調整控除申告書（つづき）",10.5,KK,{a:"middle",b:1});
+  s+=Band(L,48,760,"◆ 給与所得者の配偶者控除等申告書 ◆");
+  if(!o.sp){s+=Sl(L,74,760,386)+T(400,260,"配偶者がいないので、書かなくてよい申告書です",14,GR,{a:"middle"});}
+  else{
+    s+=Fld(L,74,260,44,"配偶者の氏名","n","sn")+Fld(280,74,200,44,"配偶者の個人番号","n")+Fld(480,74,300,44,"配偶者の生年月日","n","sb");
+    s+=Fld(L,118,760,40,"あなたと住所が異なる場合の配偶者の住所又は居所","n","sa");
+    s+=T(L+4,176,"配偶者の本年中の合計所得金額の見積額の計算",11,KK,{b:1});
+    s+=ctab(182,o.sv);
+    s+=T(L+4,314,"判定（当てはまる□に✔）",11,KK,{b:1});
+    s+=Cl(L,320,760,60)+Ck(30,344,c4&&o.c2===1,"① 62万円以下かつ70歳以上")+Ck(30,368,c4&&o.c2===2,"② 62万円以下かつ70歳未満")+Ck(410,344,c4&&o.c2===3,"③ 62万円超95万円以下")+Ck(410,368,c4&&o.c2===4,"④ 95万円超133万円以下");
+    s+=Cl(20,392,190,52)+T(26,406,"区分Ⅰ（基礎控除申告書より）",9)+(c4?T(200,436,o.cat,20,RED,{a:"end",b:1}):"");
+    s+=Cl(210,392,190,52)+T(216,406,"区分Ⅱ（判定の番号）",9)+(c4?T(390,436,["","①","②","③","④"][o.c2],20,RED,{a:"end",b:1}):"");
+    s+=Cl(400,392,190,52)+T(406,406,"配偶者控除の額",9)+(c4&&o.c2<=2?T(580,436,cm(o.spAmt)+"円",15,RED,{a:"end",b:1}):Sl(400,392,190,52));
+    s+=Cl(590,392,190,52)+T(596,406,"配偶者特別控除の額",9)+(c4&&o.c2>=3?T(770,436,cm(o.spAmt)+"円",15,RED,{a:"end",b:1}):Sl(590,392,190,52));
+    if(!c4)s+=T(400,458,"この条件では控除を受けられないか、会社への確認が必要です（1枚目の「確認しておくこと」を見てください）",10.5,RED,{a:"middle"});
+  }
+  s+=Band(L,480,760,"◆ 給与所得者の特定親族特別控除申告書 ◆");
+  if(!o.tr){s+=Sl(L,506,760,260)+T(400,640,"19〜22歳の特定親族がいないので、書かなくてよい申告書です",14,GR,{a:"middle"});}
+  else{
+    s+=Fld(L,506,260,44,"特定親族の氏名","n","tn")+Fld(280,506,200,44,"特定親族の個人番号","n")+Fld(480,506,150,44,"あなたとの続柄","n","tz")+Fld(630,506,150,44,"生年月日","n","tb");
+    s+=Fld(L,550,760,40,"あなたと住所が異なる場合の特定親族の住所又は居所","n","ta");
+    s+=T(L+4,608,"特定親族の本年中の合計所得金額の見積額の計算",11,KK,{b:1});
+    s+=ctab(614,o.tv);
+    s+=Cl(L,738,760,46)+T(L+6,752,"特定親族特別控除の額",10)+(o.trOK?T(770,776,cm(o.trAmt)+"円",16,RED,{a:"end",b:1}):T(770,776,o.ht===null?"会社に確認してください":"対象外（所得が62万円超123万円以下の範囲外）",12,RED,{a:"end",b:1}));
+  }
+  var nt=["個人番号（マイナンバー）は、印刷してから自分で書いてください（このアプリでは入力できません）。","「所得」は年収ではありません。給与だけの人は、年収から給与所得控除を引いた金額です。","　（令和8年分は、年収74万1,000円以上219万1,000円未満なら、年収－74万円）","ほかの会社にも給与がある人は、その分も合計して所得を見積もります。","配偶者や特定親族は、あなた以外の人の控除と重ねて受けることはできません。"];
+  nt.forEach(function(t,i){s+=T(L+6,810+i*20,t,10.5);});
+  s+=T(L+6,930,"参照：国税庁「令和8年分 各種控除について」ほか　https://www.nta.go.jp/users/gensen/nencho/index.htm",10,GR);
+  s+=T(400,1110,"国税庁の公式ツールではありません。最終判断は、会社の担当者または税務署に確認してください。",10,GR,{a:"middle"});
+  return s;
+}
+function panel(o){
+  function e(v){return String(v||"").replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");}
+  function f(k,l,ph){return '<label class="lb">'+l+'<input class="inp" data-k="'+k+'" type="text" autocomplete="off" placeholder="'+e(ph)+'" value="'+e(FV[k])+'"></label>';}
+  var dt="例：昭和60年(1985年)4月1日";
+  var h='<details class="card noprint" id="pnl" style="margin:10px 0"><summary>赤枠の欄に書いて、プレビューする（任意）</summary><p class="sub" style="margin:6px 0">入れた内容は、この端末の画面にだけ表示します。送信も保存もしません。画像やPDFにすると、入れた内容もそのまま写ります。個人番号（マイナンバー）の入力欄は用意していません。</p>';
+  h+='<div class="sec">あなた</div>'+f("zm","所轄税務署長（税務署名）")+f("nm","あなたの氏名")+f("ad","あなたの住所又は居所");
+  if(o.sp)h+='<div class="sec">配偶者</div>'+f("sn","配偶者の氏名")+f("sb","配偶者の生年月日",dt)+f("sa","住所が異なる場合の配偶者の住所");
+  if(o.tr)h+='<div class="sec">特定親族（19〜22歳の家族）</div>'+f("tn","氏名")+f("tz","あなたとの続柄","例：長男")+f("tb","生年月日",dt)+f("ta","住所が異なる場合の住所");
+  if(o.adjOn)h+='<div class="sec">所得金額調整控除</div>'+f("un","☆ 扶養親族等（氏名・生年月日・所得の見積額）")+f("uh","★ 特別障害者に該当する事実","例：身体障害者手帳1級　平成29年4月11日交付");
+  return h+'</details>';
+}
+
+function result(){
+  var o=RS(),h="",d;
+  function money(n){return cm(n)+"円";}
+  h+='<h2>'+YR+'分　申告書の書き方</h2>';
+  h+='<div class="notice">いまの年末調整（令和8年分）で使う申告書です。基礎控除申告書は全員が出し、そのほかは当てはまる人だけが出します。</div>';
+  h+='<div class="row noprint"><button class="btn p" id="t1" type="button">記入イメージ</button><button class="btn" id="t2" type="button">欄ごとの説明</button></div><div id="frm"></div><div id="lst" style="display:none">';
+  // 基礎控除
+  if(o.im==="U")h+=row("ask","基礎控除申告書（全員が出します）","収入が「わからない」を選びました。基礎控除の額は、会社の担当者に確認してください。");
+  else h+=row("yes","基礎控除申告書（全員が出します）","合計所得の見積額："+(o.mv?money(o.mv.H)+"（給与の所得 "+money(o.mv.sal)+" ＋ そのほか "+money(o.mv.oth)+"）":"給与だけで年収"+(o.ti===0?"665万円以下":"665万円超850万円以下")+"の目安です。自分で計算して記入してください")+"<br>判定：「"+(o.ti!==null&&o.ti>=0?TI[o.ti][0]:"2,500万円超")+"」に✔<br>基礎控除の額："+(o.kiso!==undefined?(o.kiso?money(o.kiso):"0円（受けられません）"):"")+(o.sp&&o.cat?"<br>区分Ⅰ："+o.cat+"（配偶者控除等を受ける場合に書きます）":""));
+  // 所得金額調整控除
+  if(o.adjOn)h+=row("yes","所得金額調整控除申告書","年収が850万円を超え、条件に当てはまるため、書きます。当てはまる「要件」に✔を付け、☆（扶養親族等）や★（特別障害者の事実）を書きます。<br>調整控除の額（会社が計算）の目安："+money(o.adj));
+  else h+=row("no","所得金額調整控除申告書",o.R!==undefined&&o.R>8500000?"特別障害者や23歳未満の扶養親族などがいないため、書かなくてよいです。":"年収が850万円以下のため、書かなくてよいです。");
+  // 配偶者
+  if(!o.sp)h+=row("no","配偶者控除等申告書","配偶者がいないので、書かなくてよいです。");
+  else if(!o.spLive)h+=row("ask","配偶者控除等申告書","生活費がいっしょでない場合は、受けられないことが多いです。会社に確認してください。");
+  else if(o.hs===null||o.im==="U")h+=row("ask","配偶者控除等申告書","収入が「わからない」ため判定できません。会社の担当者に確認してください。");
+  else if(!o.spOK)h+=row("no","配偶者控除等申告書",o.c2===0?"配偶者の合計所得が133万円を超えるため、書かなくてよいです。":"あなたの合計所得が1,000万円を超えるため、書かなくてよいです。");
+  else h+=row("yes","配偶者控除等申告書","配偶者の合計所得の見積額："+money(o.hs)+"<br>判定：「"+["","① 62万円以下かつ70歳以上","② 62万円以下かつ70歳未満","③ 62万円超95万円以下","④ 95万円超133万円以下"][o.c2]+"」に✔<br>区分Ⅰ："+o.cat+"、区分Ⅱ："+["","①","②","③","④"][o.c2]+"<br>"+(o.c2<=2?"配偶者控除の額":"配偶者特別控除の額")+"："+money(o.spAmt)+"<br>区分Ⅰと区分Ⅱを、国税庁の控除額の表に当てはめて決まります（この画面は当てはめ済みです）。");
+  // 特定親族
+  if(!o.tr)h+=row("no","特定親族特別控除申告書","19〜22歳で所得62万円超の家族がいないので、書かなくてよいです。");
+  else if(o.ht===null)h+=row("ask","特定親族特別控除申告書","収入が「わからない」ため判定できません。会社の担当者に確認してください。");
+  else if(!o.trOK)h+=row("no","特定親族特別控除申告書",o.ht<=620000?"所得が62万円以下なので、扶養控除（扶養控除等申告書）の対象です。この申告書は使いません。":"所得が123万円を超えるため、書かなくてよいです。");
+  else h+=row("yes","特定親族特別控除申告書","特定親族の合計所得の見積額："+money(o.ht)+"<br>特定親族特別控除の額："+money(o.trAmt)+"<br>氏名・生年月日・続柄などを書きます。");
+  if(o.notes.length)h+=row("ask","確認しておくこと","<ul>"+o.notes.map(function(t){return "<li>"+t+"</li>";}).join("")+"</ul>");
+  h+='</div>';
+  h+='<div class="notice">税額の計算や、代わりに書くことはしません。これは目安で、国税庁の公式ツールではありません。最終判断は、会社の担当者または税務署に確認してください。</div>';
+  h+='<div class="row noprint"><button class="btn" id="bk" type="button">戻る</button><button class="btn" id="rs" type="button">最初からやり直す</button></div><div class="row noprint"><button class="btn p" id="pdf" type="button">PDFにして保存・共有する</button></div><div class="row noprint"><button class="btn" id="img" type="button">画像にして保存する</button><button class="btn" id="pr" type="button">印刷する</button></div><div id="out" class="noprint"></div><p class="sub noprint">PDFや画像は、この端末の中で作ります。どこにも送りません。保存できないときは、SafariやChromeなどのブラウザで開き直してください。</p>';
+  d=el(h);
+  d.querySelector("#bk").onclick=function(){ans.pop();render();};
+  d.querySelector("#rs").onclick=function(){ans=[];FV={};render();};
+  var out=d.querySelector("#out"),fr=d.querySelector("#frm"),ls=d.querySelector("#lst"),t1=d.querySelector("#t1"),t2=d.querySelector("#t2"),pb=d.querySelector("#pdf"),ib=d.querySelector("#img");
+  var jpg=null,pn=[],blob=null,sv=[],tok=0,tm=0;
+  fr.innerHTML='<p class="sub">赤い枠＝自分で書く欄、赤い文字＝記入内容、斜線＝書かなくてよい欄です。指で拡大したり、横にスクロールしたりできます。</p>'+panel(RS())+'<div id="svgs"></div>';
+  function draw(){var f2=RS();sv=[wrap(pg1(f2)),wrap(pg2(f2))];d.querySelector("#svgs").innerHTML=sv.map(function(x){return '<div class="fw">'+x+'</div>';}).join("");}
+  function sched(){
+    var my=++tok;jpg=null;pn=[];blob=null;out.innerHTML="";pb.disabled=true;pb.textContent="PDFを準備しています…";clearTimeout(tm);
+    tm=setTimeout(function(){prep(sv,function(a,b,bl){if(my!==tok)return;jpg=a;pn=b;blob=bl;pb.disabled=false;pb.textContent="PDFにして保存・共有する";});},500);
+  }
+  fr.addEventListener("input",function(e){var t=e.target;if(t&&t.getAttribute&&t.getAttribute("data-k")){FV[t.getAttribute("data-k")]=t.value;draw();sched();}});
+  draw();sched();
+  t1.onclick=function(){fr.style.display="";ls.style.display="none";t1.className="btn p";t2.className="btn";};
+  t2.onclick=function(){fr.style.display="none";ls.style.display="";t2.className="btn p";t1.className="btn";};
+  d.querySelector("#pr").onclick=function(){window.print();};
+  pb.onclick=function(){
+    if(!blob){out.innerHTML='<div class="notice">この画面ではPDFを作れませんでした。「画像にして保存する」を試すか、SafariやChromeで開き直してください。</div>';return;}
+    var u=URL.createObjectURL(blob);
+    out.innerHTML='<div class="card" style="margin-top:12px"><p style="margin:0 0 8px">PDFを作りました。下のどちらかを押してください。</p><a class="btn p" style="display:block;text-align:center;text-decoration:none;margin-bottom:8px" href="'+u+'" download="fuyou-guide.pdf">PDFをダウンロード</a><a class="btn" style="display:block;text-align:center;text-decoration:none;color:inherit" href="'+u+'" target="_blank" rel="noopener">PDFを開く</a><p class="sub" style="margin:8px 0 0">保存できないときは、下の「画像にして保存する」を使ってください。</p></div>';
+    try{var f=new File([blob],"fuyou-guide.pdf",{type:"application/pdf"});if(navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f],title:"扶養控除等申告書 記入メモ"}).catch(function(){});}catch(e){}
+  };
+  ib.onclick=function(){
+    if(!pn.length){out.innerHTML='<div class="notice">準備中か、この画面では画像を作れませんでした。少し待ってからもう一度押すか、スクリーンショットで保存してください。</div>';return;}
+    var q='<div class="card" style="margin-top:12px"><p style="margin:0 0 8px">画像を長押しして、保存してください（'+pn.length+'枚）。</p>';
+    pn.forEach(function(u,k){q+='<img alt="記入イメージ '+(k+1)+'枚目" src="'+u+'" style="width:100%;border:1px solid var(--bd);margin-bottom:8px"><a class="btn" style="display:block;text-align:center;text-decoration:none;color:inherit;margin-bottom:12px" href="'+u+'" download="fuyou-guide-'+(k+1)+'.png">'+(k+1)+'枚目をダウンロード</a>';});
+    out.innerHTML=q+'</div>';
+  };
+  return d;
+}
+
+render();
+</script>
+</body>
+</html>

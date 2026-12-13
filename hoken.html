@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>保険料控除申告書 書き方ガイド（非公式）</title>
+<style>
+:root{--bg:#f3f5f8;--card:#fff;--tx:#16202e;--mu:#586476;--pri:#1b4f9c;--pb:#e6eefa;--bd:#cdd5e0;
+--ok:#0b6b38;--okb:#e3f4ea;--no:#5d6675;--nob:#eceff3;--wn:#8a4f00;--wnb:#fff1d6;--me:#5a2f8f;--meb:#efe8f9}
+@media (prefers-color-scheme:dark){:root{--bg:#10151d;--card:#1a212c;--tx:#e8edf4;--mu:#a3adbc;--pri:#8db6f5;--pb:#1f2c42;--bd:#303a49;
+--ok:#7fd6a2;--okb:#17301f;--no:#aab3c0;--nob:#242c38;--wn:#f2c070;--wnb:#3a2d12;--me:#c9a9f2;--meb:#2b2140}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.75 "Hiragino Sans","Yu Gothic UI","Noto Sans JP","Meiryo",sans-serif;
+padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+main{max-width:640px;margin:0 auto;padding:16px 16px 40px}
+h1{font-size:1.25rem;margin:4px 0 4px;line-height:1.5}
+h2{font-size:1.2rem;line-height:1.55;margin:18px 0 10px}
+.sub{color:var(--mu);font-size:.9rem;margin:0 0 10px}
+.notice{background:var(--wnb);color:var(--wn);border-radius:10px;padding:10px 12px;font-size:.88rem;line-height:1.65;margin:10px 0}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px 14px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+.opt{display:block;width:100%;text-align:left;margin:10px 0 0;padding:16px 16px;min-height:60px;background:var(--card);border:2px solid var(--bd);border-radius:12px;font-size:1.02rem;font-weight:600;line-height:1.5}
+.opt small{display:block;font-weight:400;color:var(--mu);font-size:.85rem;margin-top:2px}
+.opt:active,.opt.on{border-color:var(--pri);background:var(--pb)}
+.opt.on::before{content:"✔ ";color:var(--pri)}
+.row{display:flex;gap:8px;margin-top:14px}
+.btn{flex:1;padding:14px;border-radius:10px;border:1px solid var(--bd);background:var(--card);font-weight:600;min-height:52px}
+.btn.p{background:var(--pri);border-color:var(--pri);color:#fff}
+@media (prefers-color-scheme:dark){.btn.p{color:#0b1420}}
+.help{margin:10px 0 0}
+.hb{background:none;border:1px solid var(--pri);color:var(--pri);border-radius:999px;padding:6px 14px;font-size:.9rem;font-weight:600;min-height:40px}
+.hbox{display:none;margin-top:10px;background:var(--pb);border-radius:10px;padding:12px;font-size:.93rem;line-height:1.75}
+.hbox.show{display:block}
+.step{color:var(--mu);font-size:.85rem}
+.sec{margin:20px 0 6px;font-weight:700;font-size:1.02rem;border-left:5px solid var(--pri);padding-left:10px}
+.f{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin:10px 0}
+.f h3{font-size:.98rem;margin:0 0 6px;line-height:1.55}
+.f p{margin:4px 0;font-size:.95rem;line-height:1.7}
+.tag{display:inline-block;padding:2px 10px;border-radius:6px;font-size:.82rem;font-weight:700;margin-right:6px;white-space:nowrap}
+.t-yes{background:var(--okb);color:var(--ok)}.t-no{background:var(--nob);color:var(--no)}
+.t-ask{background:var(--wnb);color:var(--wn)}.t-me{background:var(--meb);color:var(--me)}
+.box{font-family:inherit}
+ul{margin:6px 0;padding-left:1.3em}li{margin:3px 0}
+.ref{font-size:.85rem;color:var(--mu);word-break:break-all}
+.ref a{color:var(--pri)}
+table{border-collapse:collapse;width:100%;font-size:.85rem}td,th{border:1px solid var(--bd);padding:6px;text-align:left;vertical-align:top}
+.wrap{overflow-x:auto}
+.fw{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--bd);background:#fff;margin:10px 0}.fw svg{display:block;width:800px;height:auto}
+.lb{display:block;font-size:.88rem;color:var(--mu);margin-top:8px}.inp{width:100%;font:inherit;font-size:1rem;padding:11px 12px;border:2px solid var(--bd);border-radius:10px;background:var(--card);color:var(--tx);margin:4px 0 6px}.inp:focus{border-color:var(--pri);outline:none}details>summary{font-weight:700;cursor:pointer;min-height:40px;display:flex;align-items:center}
+@media print{details,.noprint{display:none!important}.fw{overflow:visible;border:0}.fw svg{width:100%}body{background:#fff;color:#000;font-size:13px}.noprint{display:none!important}.f,.card{break-inside:avoid;border-color:#999}.tag{border:1px solid #666;background:#fff!important;color:#000!important}}
+</style>
+</head>
+<body>
+<main>
+<p class="noprint" style="margin:0 0 8px;font-size:.9rem"><a href="index.html" style="color:var(--pri)">← 年末調整ガイドのトップへ</a></p>
+<h1>保険料控除申告書 書き方ガイド</h1>
+<p class="sub">令和8年分の年末調整で使う「保険料控除申告書」（生命保険・地震保険・社会保険料など）の書き方と、控除額の計算が分かります。</p>
+<div class="notice">国税庁の公式ツールではありません。最終判断は、会社の担当者または税務署に確認してください。入力した内容はこの端末の中だけで使い、どこにも送らず、保存もしません（画面を閉じると消えます）。氏名・住所・マイナンバーは入力しません。</div>
+<div id="app"></div>
+<hr style="border:0;border-top:1px solid var(--bd);margin:26px 0 12px">
+<div class="ref">
+<p><b>このアプリが使っている基準</b>（国税庁の令和8年分の資料で 2026年12月2日に確認）</p>
+<div class="wrap"><table>
+<tr><th>種類</th><th>控除額の上限</th></tr>
+<tr><td>一般の生命保険料</td><td>新：4万円（23歳未満の扶養親族がいる人は6万円）／旧：5万円</td></tr>
+<tr><td>介護医療保険料</td><td>4万円</td></tr>
+<tr><td>個人年金保険料</td><td>新：4万円／旧：5万円</td></tr>
+<tr><td>生命保険料控除の合計</td><td>12万円</td></tr>
+<tr><td>地震保険料</td><td>地震保険料：5万円／旧長期損害保険料：1万5,000円／合わせて5万円</td></tr>
+<tr><td>社会保険料・小規模企業共済等掛金</td><td>払った金額の全額</td></tr>
+</table></div>
+<p><b>保険の名前 → 申告書の区分（早見表）</b></p>
+<div class="wrap"><table>
+<tr><th>保険の名前</th><th>区分</th></tr>
+<tr><td>終身保険・定期保険・養老保険・学資保険・収入保障保険・生命共済</td><td>一般の生命保険料（平成24年以後：新Ａ／平成23年以前：旧Ｂ）</td></tr>
+<tr><td>医療保険・がん保険・民間の介護保険・入院特約（平成24年以後の契約）</td><td>介護医療保険料（新Ｃ）</td></tr>
+<tr><td>医療保険・がん保険（平成23年以前の契約）</td><td>一般の生命保険料（旧Ｂ）</td></tr>
+<tr><td>個人年金保険（税制適格特約付き）</td><td>個人年金保険料（新Ｄ／旧Ｅ）</td></tr>
+<tr><td>個人年金保険（特約なし）</td><td>一般の生命保険料</td></tr>
+<tr><td>地震保険</td><td>地震保険料 Ⓑ</td></tr>
+<tr><td>満期返戻金のある長期の損害保険（平成18年以前の契約）</td><td>旧長期損害保険料 Ⓒ</td></tr>
+<tr><td>自動車保険・火災保険・自転車保険・傷害保険（掛け捨て）・旅行保険・ペット保険</td><td>対象外（書きません）</td></tr>
+</table></div>
+<p><b>参照元（国税庁）</b></p>
+<p>・令和8年分 年末調整のしかた・各種申告書の記載例（保険料控除申告書）<br><a href="https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/301.pdf" target="_blank" rel="noopener noreferrer">https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/301.pdf</a></p>
+<p>・令和8年度改正のあらまし（生命保険料控除の特例の延長）<br><a href="https://www.nta.go.jp/publication/pamph/gensen/2026kaisei.pdf" target="_blank" rel="noopener noreferrer">https://www.nta.go.jp/publication/pamph/gensen/2026kaisei.pdf</a></p>
+<p>・年末調整がよくわかるページ<br><a href="https://www.nta.go.jp/users/gensen/nencho/index.htm" target="_blank" rel="noopener noreferrer">https://www.nta.go.jp/users/gensen/nencho/index.htm</a></p>
+<p>制度や金額は毎年変わります。使う前に、上のページで最新の内容を確認してください。</p>
+</div>
+</main>
+<script>
+"use strict";
+var ans=[],sel=[],app=document.getElementById("app");
+var CALC=["金額を入力して調べる","calc","<small>年収などを入れると、所得を自動で計算します</small>"];
+var RED="#d0021b",KK="#222",GR="#7b8089",LG="#eceff3";
+var FV={};
+function G(k){for(var i=ans.length-1;i>=0;i--)if(ans[i][0]===k)return ans[i][1];}
+function GX(k){for(var i=ans.length-1;i>=0;i--)if(ans[i][0]===k)return ans[i][2];}
+function Q(k,q,help,opts,multi){return{k:k,q:q,help:help,opts:opts,multi:multi};}
+function el(h){var d=document.createElement("div");d.innerHTML=h;return d;}
+function nm(v){v=String(v||"").replace(/[０-９]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[^0-9]/g,"");return v?parseInt(v,10):0;}
+function cm(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,",");}
+function yen(n){return cm(Math.round(n))+"円";}
+function render(){
+  var q=nextQ();window.scrollTo(0,0);
+  if(!q){app.innerHTML="";app.appendChild(result());return;}
+  sel=[];
+  var c=el('<div class="step">質問 '+(ans.length+1)+'</div><h2>'+q.q+'</h2>'
+    +'<div class="help"><button class="hb" type="button" aria-expanded="false">？ 説明</button><div class="hbox">'+q.help+'</div></div><div class="os"></div><div class="row noprint"></div>');
+  var hb=c.querySelector(".hb"),hx=c.querySelector(".hbox");
+  hb.onclick=function(){var s=hx.classList.toggle("show");hb.setAttribute("aria-expanded",s);};
+  var os=c.querySelector(".os");
+  q.opts.forEach(function(o){
+    var b=document.createElement("button");b.type="button";b.className="opt";b.innerHTML=o[0]+(o[2]||"");
+    b.onclick=function(){
+      if(q.multi){var j=sel.indexOf(o[1]);if(j<0){sel.push(o[1]);b.classList.add("on");}else{sel.splice(j,1);b.classList.remove("on");}}
+      else if(o[1]==="calc"){calcScreen(q);}else{ans.push([q.k,o[1]]);render();}
+    };os.appendChild(b);
+  });
+  var row=c.querySelector(".row");
+  if(ans.length){var bk=document.createElement("button");bk.type="button";bk.className="btn";bk.textContent="戻る";bk.onclick=function(){ans.pop();render();};row.appendChild(bk);}
+  if(q.multi){var nx=document.createElement("button");nx.type="button";nx.className="btn p";nx.textContent="次へ";nx.onclick=function(){ans.push([q.k,sel.slice()]);render();};row.appendChild(nx);}
+  app.innerHTML="";app.appendChild(c);
+}
+function X(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+function T(x,y,t,z,c,o){o=o||{};return '<text x="'+x+'" y="'+y+'" font-size="'+z+'" fill="'+(c||KK)+'"'+(o.b?' font-weight="700"':'')+(o.a?' text-anchor="'+o.a+'"':'')+'>'+X(t)+'</text>';}
+function Rc(x,y,w,h,c,sw,f){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+(f||"none")+'" stroke="'+(c||"none")+'" stroke-width="'+(sw||1)+'"/>';}
+function Ln(a,b,c,e,col,sw){return '<line x1="'+a+'" y1="'+b+'" x2="'+c+'" y2="'+e+'" stroke="'+col+'" stroke-width="'+(sw||1)+'"/>';}
+function Cl(x,y,w,h){return Rc(x,y,w,h,KK,1);}
+function Nd(x,y,w,h){return Rc(x+3,y+3,w-6,h-6,RED,1.8);}
+function Sl(x,y,w,h){return Ln(x+3,y+h-3,x+w-3,y+3,GR,1);}
+function Ov(cx,cy,rx,ry){return '<ellipse cx="'+cx+'" cy="'+cy+'" rx="'+rx+'" ry="'+ry+'" fill="none" stroke="'+RED+'" stroke-width="2"/>';}
+function Mk(x,y){return '<path d="M'+(x+2)+' '+(y-5)+' L'+(x+5)+' '+(y-1)+' L'+(x+12)+' '+(y-14)+'" fill="none" stroke="'+RED+'" stroke-width="2.4"/>';}
+function Ck(x,y,on,lab){return Rc(x,y-11,12,12,KK,1)+(on?Mk(x,y):"")+(lab?T(x+17,y,lab,11):"");}
+function Band(x,y,w,t){return Rc(x,y,w,22,KK,1,LG)+T(x+6,y+15,t,12,KK,{b:1});}
+function Hd(x,y,w,h,t){return Cl(x,y,w,h)+T(x+w/2,y+h/2+4,t,10,KK,{a:"middle"});}
+function Tx(x,y,w,h,v,z){
+  if(!v)return "";z=z||13;var iw=w-14,out,i,k;
+  for(;;){
+    var cap=iw/z;out=[];var cur="",cw=0;
+    for(i=0;i<v.length;i++){var ww=v.charCodeAt(i)<256?0.55:1;if(cw+ww>cap&&cur){out.push(cur);cur="";cw=0;}cur+=v[i];cw+=ww;}
+    out.push(cur);
+    if(out.length*z*1.25<=h-6||z<=7)break;z-=1;
+  }
+  var t="";for(k=0;k<out.length;k++)t+=T(x+7,y+3+z+k*z*1.25,out[k],z,RED);
+  return t;
+}
+function ivt(key,cv){var t=FV[key];if(t)return t;return cv===undefined?"":yen(cv);}
+function Fld(x,y,w,h,lab,m,key){return Cl(x,y,w,h)+T(x+5,y+13,lab,10)+(m==="n"?Nd(x,y+13,w,h-13)+(key?Tx(x,y+13,w,h-13,FV[key]):T(x+9,y+h-9,"自分で書く（マイナンバーは入力できません）",9,GR)):T(x+w/2,y+h-13,"会社が記入する欄",11,GR,{a:"middle"}));}
+function wrap(inner){return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1131" width="800" height="1131" font-family="Hiragino Sans,Yu Gothic UI,Noto Sans JP,Meiryo,sans-serif">'+Rc(0,0,800,1131,null,0,"#fff")+inner+'</svg>';}
+function prep(sv,cb){
+  var J=[],P=[],k=0;
+  (function nx(){
+    if(k>=sv.length){try{cb(J,P,mkPdf(J));}catch(e){cb(null,P,null);}return;}
+    var im=new Image();
+    im.onload=function(){try{var c=document.createElement("canvas");c.width=1600;c.height=2262;var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,1600,2262);x.drawImage(im,0,0,1600,2262);J.push(b64(c.toDataURL("image/jpeg",0.92)));P.push(c.toDataURL("image/png"));k++;nx();}catch(e){cb(null,P,null);}};
+    im.onerror=function(){cb(null,P,null);};
+    im.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(sv[k]);
+  })();
+}
+function b64(u){var s=atob(u.split(",")[1]),a=new Uint8Array(s.length);for(var i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a;}
+function mkPdf(jp){
+  var enc=new TextEncoder(),parts=[],off=[],len=0,N=2+3*jp.length,kids=[];
+  function P(x){if(typeof x==="string")x=enc.encode(x);parts.push(x);len+=x.length;}
+  function O(n,d,s){off[n]=len;P(n+" 0 obj\n"+d+"\n");if(s){P("stream\n");P(s);P("\nendstream\n");}P("endobj\n");}
+  P("%PDF-1.4\n");
+  jp.forEach(function(_,i){kids.push((3+3*i)+" 0 R");});
+  O(1,"<< /Type /Catalog /Pages 2 0 R >>");
+  O(2,"<< /Type /Pages /Kids ["+kids.join(" ")+"] /Count "+jp.length+" >>");
+  jp.forEach(function(b,i){
+    var p=3+3*i,c="q 595 0 0 842 0 0 cm /Im0 Do Q";
+    O(p,"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /XObject << /Im0 "+(p+2)+" 0 R >> >> /Contents "+(p+1)+" 0 R >>");
+    O(p+1,"<< /Length "+c.length+" >>",c);
+    O(p+2,"<< /Type /XObject /Subtype /Image /Width 1600 /Height 2262 /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length "+b.length+" >>",b);
+  });
+  var xp=len,x="xref\n0 "+(N+1)+"\n0000000000 65535 f \n";
+  for(var n=1;n<=N;n++)x+=("0000000000"+off[n]).slice(-10)+" 00000 n \n";
+  P(x+"trailer\n<< /Size "+(N+1)+" /Root 1 0 R >>\nstartxref\n"+xp+"\n%%EOF");
+  return new Blob(parts,{type:"application/pdf"});
+}
+function row(tag,t,h){
+  var m={yes:["t-yes","書く"],no:["t-no","書かなくてよい"],ask:["t-ask","会社に確認"],me:["t-me","自分で書く"]}[tag];
+  return '<div class="f"><h3><span class="tag '+m[0]+'">'+m[1]+'</span>'+t+'</h3><p>'+h+'</p></div>';
+}
+
+var YR="令和8年(2026年)";
+var KINDS=[["A","一般の生命保険（新）","<small>平成24年（2012年）1月1日以後の契約。控除証明書に「新」と書いてあります</small>"],["B","一般の生命保険（旧）","<small>平成23年（2011年）12月31日以前の契約</small>"],["C","介護医療保険（新）","<small>平成24年（2012年）1月1日以後の契約</small>"],["D","個人年金保険（新）","<small>平成24年（2012年）1月1日以後の契約</small>"],["E","個人年金保険（旧）","<small>平成23年（2011年）12月31日以前の契約</small>"],["Q","地震保険","<small>地震保険料控除証明書にある金額</small>"],["R","旧長期損害保険（積立傷害など）","<small>平成18年（2006年）12月31日以前の契約で、満期返戻金があるもの</small>"],["S","社会保険料（自分で直接払った分）","<small>国民年金保険料など。給与から天引きされた分は入れません</small>"],["U","小規模企業共済・iDeCoなどの掛金","<small>自分で直接払った掛金</small>"]];
+var NM={A:"一般の生命保険（新）Ａ",B:"一般の生命保険（旧）Ｂ",C:"介護医療保険（新）Ｃ",D:"個人年金保険（新）Ｄ",E:"個人年金保険（旧）Ｅ",Q:"地震保険料 Ⓑ",R:"旧長期損害保険料 Ⓒ",S:"社会保険料",U:"小規模企業共済等掛金"};
+function up(x){return Math.ceil(x-1e-9);}
+function f1(x){return x<=0?0:up(x<=20000?x:x<=40000?x/2+10000:x<=80000?x/4+20000:40000);}
+function f2(x){return x<=0?0:up(x<=30000?x:x<=60000?x/2+15000:x<=120000?x/4+30000:60000);}
+function f3(x){return x<=0?0:up(x<=25000?x:x<=50000?x/2+12500:x<=100000?x/4+25000:50000);}
+function fq(x){return x<=0?0:x<=10000?x:Math.min(15000,up(x/2+5000));}
+function dsc(t,x){
+  if(t===1)return x<=20000?"20,000円以下なので全額":x<=40000?yen(x)+" × 1/2 ＋ 10,000円":x<=80000?yen(x)+" × 1/4 ＋ 20,000円":"80,000円を超えるので一律 40,000円";
+  if(t===2)return x<=30000?"30,000円以下なので全額":x<=60000?yen(x)+" × 1/2 ＋ 15,000円":x<=120000?yen(x)+" × 1/4 ＋ 30,000円":"120,000円を超えるので一律 60,000円";
+  return x<=25000?"25,000円以下なので全額":x<=50000?yen(x)+" × 1/2 ＋ 12,500円":x<=100000?yen(x)+" × 1/4 ＋ 25,000円":"100,000円を超えるので一律 50,000円";
+}
+function calcAll(v,young){
+  var o={v:v,young:young},A=v.A||0,B=v.B||0,C=v.C||0,D=v.D||0,E=v.E||0,Q=v.Q||0,R=v.R||0;
+  o.a1=A?(young?f2(A):f1(A)):0;o.b1=f3(B);
+  o.ip=(A&&B)?Math.max(Math.min(young?60000:40000,o.a1+o.b1),o.b1):(A?o.a1:o.b1);
+  o.kg=f1(C);o.d1=f1(D);o.e1=f3(E);
+  o.nk=(D&&E)?Math.max(Math.min(40000,o.d1+o.e1),o.e1):(D?o.d1:o.e1);
+  o.life=Math.min(120000,o.ip+o.kg+o.nk);
+  o.q1=Math.min(50000,Q);o.r1=fq(R);o.quake=Math.min(50000,o.q1+o.r1);
+  o.S=v.S||0;o.U=v.U||0;
+  return o;
+}
+var PROD=[["P1","死亡保障のある保険","<small>終身保険・定期保険・養老保険・学資保険・収入保障保険など。県民共済・JA共済などの生命共済の死亡保障もここです</small>"],["P2","医療保険・がん保険・民間の介護保険","<small>入院・手術・がん・介護に備える保険。入院特約や先進医療特約などの保険料もここです</small>"],["P3","個人年金保険","<small>老後などに、年金として受け取るための保険</small>"],["P4","地震保険","<small>火災保険とセットで入る、地震・噴火・津波の保険（火災保険料そのものは対象外）</small>"],["P5","古い長期の損害保険","<small>平成18年（2006年）12月31日以前に契約した、満期返戻金のある長期の火災保険・傷害保険など</small>"],["P6","自分で直接払った社会保険料","<small>国民年金保険料・国民健康保険料・介護保険料など（給与から天引きされた分は書きません）</small>"],["P7","iDeCo・小規模企業共済などの掛金","<small>自分で直接払った掛金</small>"]];
+var HINT={A:"死亡保障のある保険（新）の証明額の合計。税制適格特約のない個人年金保険（新）もここに入れます",B:"平成23年（2011年）12月31日以前に契約した、死亡保障・医療保険・がん保険などの証明額の合計",C:"医療保険・がん保険・民間の介護保険（新）の証明額の合計（控除証明書の「介護医療保険料」）",D:"税制適格特約付きの個人年金保険（新）の証明額の合計（控除証明書の「個人年金保険料」）",E:"税制適格特約付きの個人年金保険（旧）の証明額の合計",Q:"地震保険料控除証明書にある金額の合計",R:"旧長期損害保険料の金額の合計",S:"自分で直接払った社会保険料の合計",U:"自分で直接払った掛金の合計"};
+var DTQ=[["平成24年（2012年）1月1日以後","n","<small>「新」の契約</small>"],["平成23年（2011年）12月31日以前","o","<small>「旧」の契約</small>"]];
+function kindsOf(){
+  var p=G("prod")||[],k=[],d1=G("dt1")||[],d2=G("dt2")||[],d3=G("dt3")||[],tk=G("tk");
+  if(p.indexOf("P1")>=0){if(d1.indexOf("n")>=0)k.push("A");if(d1.indexOf("o")>=0)k.push("B");}
+  if(p.indexOf("P2")>=0){if(d2.indexOf("n")>=0)k.push("C");if(d2.indexOf("o")>=0)k.push("B");}
+  if(p.indexOf("P3")>=0){if(tk==="y"){if(d3.indexOf("n")>=0)k.push("D");if(d3.indexOf("o")>=0)k.push("E");}else{if(d3.indexOf("n")>=0)k.push("A");if(d3.indexOf("o")>=0)k.push("B");}}
+  if(p.indexOf("P4")>=0)k.push("Q");if(p.indexOf("P5")>=0)k.push("R");if(p.indexOf("P6")>=0)k.push("S");if(p.indexOf("P7")>=0)k.push("U");
+  return "ABCDEQRSU".split("").filter(function(c){return k.indexOf(c)>=0;});
+}
+function mapLines(){
+  var p=G("prod")||[],d1=G("dt1")||[],d2=G("dt2")||[],d3=G("dt3")||[],tk=G("tk"),m=[];
+  if(p.indexOf("P1")>=0){if(d1.indexOf("n")>=0)m.push("死亡保障のある保険（平成24年以後の契約）→ 一般の生命保険料（新）Ａ");if(d1.indexOf("o")>=0)m.push("死亡保障のある保険（平成23年以前の契約）→ 一般の生命保険料（旧）Ｂ");}
+  if(p.indexOf("P2")>=0){if(d2.indexOf("n")>=0)m.push("医療保険・がん保険・介護保険（平成24年以後の契約）→ 介護医療保険料（新）Ｃ");if(d2.indexOf("o")>=0)m.push("医療保険・がん保険など（平成23年以前の契約）→ 一般の生命保険料（旧）Ｂ");}
+  if(p.indexOf("P3")>=0){if(tk==="y"){if(d3.indexOf("n")>=0)m.push("個人年金保険・税制適格特約あり（平成24年以後の契約）→ 個人年金保険料（新）Ｄ");if(d3.indexOf("o")>=0)m.push("個人年金保険・税制適格特約あり（平成23年以前の契約）→ 個人年金保険料（旧）Ｅ");}else{if(d3.indexOf("n")>=0)m.push("個人年金保険・特約なし（平成24年以後の契約）→ 一般の生命保険料（新）Ａ");if(d3.indexOf("o")>=0)m.push("個人年金保険・特約なし（平成23年以前の契約）→ 一般の生命保険料（旧）Ｂ");}}
+  if(p.indexOf("P4")>=0)m.push("地震保険 → 地震保険料 Ⓑ");if(p.indexOf("P5")>=0)m.push("古い長期の損害保険 → 旧長期損害保険料 Ⓒ");if(p.indexOf("P6")>=0)m.push("自分で直接払った社会保険料 → 社会保険料控除");if(p.indexOf("P7")>=0)m.push("iDeCo・小規模企業共済など → 小規模企業共済等掛金控除");
+  return m;
+}
+function nextQ(){
+  var p;
+  if(G("young")===undefined)return Q("young","年齢23歳未満の家族を、扶養していますか？","平成16年（2004年）1月2日以後に生まれた家族で、所得が62万円以下（給与だけなら年収136万円以下）の人です。いる場合は、一般の生命保険（新）の控除の上限が、4万円から6万円に増えます（令和9年分まで）。",[["はい（いる）","y"],["いいえ（いない）","n"]]);
+  if(G("prod")===undefined)return Q("prod","今年払った保険や掛金は、どれですか？（いくつでも）",
+    '<b>保険の名前から、区分が決まります</b><br>・終身保険、定期保険、養老保険、学資保険、収入保障保険、生命共済 → 一般の生命保険料<br>・医療保険、がん保険、民間の介護保険、入院特約 → 介護医療保険料（平成23年以前の契約は、一般の生命保険料）<br>・個人年金保険 → 個人年金保険料（税制適格特約がない場合は、一般の生命保険料）<br>・地震保険 → 地震保険料<br><br><b>この申告書に書かない保険</b><br>自動車保険、火災保険（地震保険の分以外）、自転車保険、個人賠償責任保険、掛け捨ての傷害保険、旅行保険、ペット保険、外国の会社と直接契約した保険など。<br><br><b>書く保険</b><br>会社の団体保険など、給与から天引きされている生命保険料は、書きます（控除証明書を見てください）。<br><br>迷ったら、保険会社から届く「控除証明書」を見ます。「一般生命保険料」「介護医療保険料」「個人年金保険料」などの区分と、「新」「旧」が書いてあります。',
+    PROD.map(function(k){return [k[1],k[0],k[2]];}),true);
+  p=G("prod")||[];
+  if(p.indexOf("P1")>=0&&!(G("dt1")||[]).length)return Q("dt1","死亡保障のある保険は、いつ契約しましたか？（どちらか、または両方）","契約した日で、「新」か「旧」かが決まります。控除証明書にも「新」「旧」の記載があります。両方の契約がある人は、両方を選びます。",DTQ,true);
+  if(p.indexOf("P2")>=0&&!(G("dt2")||[]).length)return Q("dt2","医療保険・がん保険・介護保険は、いつ契約しましたか？（どちらか、または両方）","平成24年（2012年）1月1日以後の契約は「介護医療保険料」になります。平成23年（2011年）12月31日以前の契約は、一般の生命保険料（旧）として扱います。",DTQ,true);
+  if(p.indexOf("P3")>=0&&G("tk")===undefined)return Q("tk","その個人年金保険に、「個人年金保険料税制適格特約」は付いていますか？","控除証明書に「個人年金保険料」と書いてあれば、付いています。特約が付いていない個人年金保険は、「一般の生命保険料」として扱います。付いているか分からないときは、保険会社の控除証明書で確認してください。",[["付いている","y"],["付いていない・わからない","n"]]);
+  if(p.indexOf("P3")>=0&&!(G("dt3")||[]).length)return Q("dt3","個人年金保険は、いつ契約しましたか？（どちらか、または両方）","契約した日で、「新」か「旧」かが決まります。",DTQ,true);
+  if(kindsOf().length&&G("amt")===undefined)return Q("amt","払った金額を入れて、控除額を計算します","控除証明書の金額（配当金を引いたあとの「証明額」）を入れると、控除額を自動で計算します。",[["金額を入力して計算する","calc"]]);
+  return null;
+}
+function calcScreen(q){
+  var ks=kindsOf(),young=G("young")==="y",h,i;
+  window.scrollTo(0,0);
+  h='<div class="step">保険料の控除額を計算します</div><h2>'+YR+'に払った金額を入れてください</h2>'
+  +'<div class="card"><b>計算のしかた</b><p style="margin:6px 0">払った保険料から、配当金（割戻金）を引いた金額（控除証明書の「証明額」）を、種類ごとに合計して入れます。次の式で控除額を計算します（1円未満は切り上げ）。</p>'
+  +'<p style="margin:6px 0"><b>式Ⅰ（新）</b>　20,000円以下：全額／20,000円超40,000円以下：払った額×1/2＋10,000円／40,000円超80,000円以下：×1/4＋20,000円／80,000円超：一律40,000円</p>'
+  +'<p style="margin:6px 0"><b>式Ⅱ（新・23歳未満の扶養親族がいる人の一般の生命保険）</b>　30,000円以下：全額／〜60,000円：×1/2＋15,000円／〜120,000円：×1/4＋30,000円／120,000円超：一律60,000円</p>'
+  +'<p style="margin:6px 0"><b>式Ⅲ（旧）</b>　25,000円以下：全額／〜50,000円：×1/2＋12,500円／〜100,000円：×1/4＋25,000円／100,000円超：一律50,000円</p>'
+  +'<p style="margin:6px 0">新と旧の両方がある場合は、「新と旧の合計（上限：新だけなら4万円、式Ⅱなら6万円）」と「旧だけの額」の、大きいほうです。<br>一般＋介護医療＋個人年金の合計は、最高12万円です。</p>'
+  +'<p style="margin:6px 0"><b>地震保険料</b>：地震保険料は全額（最高5万円）。旧長期損害保険料は、10,000円以下は全額、超えるときは×1/2＋5,000円（最高15,000円）。合わせて最高5万円です。<br><b>社会保険料・小規模企業共済等掛金</b>：払った金額の全額です。</p></div>';
+  for(i=0;i<ks.length;i++)h+='<label class="lb">'+NM[ks[i]]+'（円）<span style="display:block;font-size:.8rem">'+HINT[ks[i]]+'</span><input class="inp" id="v'+ks[i]+'" inputmode="numeric" autocomplete="off" placeholder="例：60,000"></label>';
+  h+='<div class="row noprint"><button class="btn" id="cb" type="button">戻る</button><button class="btn p" id="go" type="button">計算する</button></div><div id="cr"></div>';
+  var c=el(h);
+  c.querySelector("#cb").onclick=function(){render();};
+  c.querySelector("#go").onclick=function(){
+    var v={},j,o,s="",cr=c.querySelector("#cr");
+    ks.forEach(function(k){v[k]=nm(c.querySelector("#v"+k).value);});
+    o=calcAll(v,young);
+    if(v.A)s+='<p style="margin:6px 0">一般（新）Ａ：'+(young?"式Ⅱ":"式Ⅰ")+'：'+dsc(young?2:1,v.A)+' ＝ '+yen(o.a1)+'</p>';
+    if(v.B)s+='<p style="margin:6px 0">一般（旧）Ｂ：式Ⅲ：'+dsc(3,v.B)+' ＝ '+yen(o.b1)+'</p>';
+    if(v.A&&v.B)s+='<p style="margin:6px 0">新と旧の両方があるので、「'+yen(o.a1)+' ＋ '+yen(o.b1)+'（上限'+(young?"6万円":"4万円")+'）」と「旧だけ '+yen(o.b1)+'」の大きいほう ＝ '+yen(o.ip)+'</p>';
+    if(v.C)s+='<p style="margin:6px 0">介護医療（新）Ｃ：式Ⅰ：'+dsc(1,v.C)+' ＝ '+yen(o.kg)+'</p>';
+    if(v.D)s+='<p style="margin:6px 0">個人年金（新）Ｄ：式Ⅰ：'+dsc(1,v.D)+' ＝ '+yen(o.d1)+'</p>';
+    if(v.E)s+='<p style="margin:6px 0">個人年金（旧）Ｅ：式Ⅲ：'+dsc(3,v.E)+' ＝ '+yen(o.e1)+'</p>';
+    if(v.D&&v.E)s+='<p style="margin:6px 0">新と旧の両方があるので、「'+yen(o.d1)+' ＋ '+yen(o.e1)+'（上限4万円）」と「旧だけ '+yen(o.e1)+'」の大きいほう ＝ '+yen(o.nk)+'</p>';
+    if(v.A||v.B||v.C||v.D||v.E)s+='<p style="margin:6px 0"><b>生命保険料控除額 ＝ '+yen(o.ip)+' ＋ '+yen(o.kg)+' ＋ '+yen(o.nk)+'（最高12万円） ＝ '+yen(o.life)+'</b></p>';
+    if(v.Q)s+='<p style="margin:6px 0">地震保険料：'+yen(v.Q)+'（最高5万円） ＝ '+yen(o.q1)+'</p>';
+    if(v.R)s+='<p style="margin:6px 0">旧長期損害保険料：'+yen(v.R)+(v.R<=10000?"（10,000円以下なので全額）":" × 1/2 ＋ 5,000円（最高15,000円）")+' ＝ '+yen(o.r1)+'</p>';
+    if(v.Q||v.R)s+='<p style="margin:6px 0"><b>地震保険料控除額 ＝ '+yen(o.q1)+' ＋ '+yen(o.r1)+'（最高5万円） ＝ '+yen(o.quake)+'</b></p>';
+    if(v.S)s+='<p style="margin:6px 0">社会保険料控除額 ＝ '+yen(v.S)+'（全額）</p>';
+    if(v.U)s+='<p style="margin:6px 0">小規模企業共済等掛金控除額 ＝ '+yen(v.U)+'（全額）</p>';
+    cr.innerHTML='<div class="card" style="margin-top:12px"><b>計算の結果</b>'+s+'<p class="sub" style="margin:6px 0 0">目安の計算です。会社の計算と数円ずれることがあります。</p></div><div class="row noprint"><button class="btn p" id="ok" type="button">この結果で進む</button></div>';
+    cr.querySelector("#ok").onclick=function(){ans.push([q.k,"ok",v]);render();};
+  };
+  app.innerHTML="";app.appendChild(c);
+}
+function RS(){
+  var ks=kindsOf(),v=G("amt")==="ok"?GX("amt"):{};
+  var o=calcAll(v,G("young")==="y");o.ks=ks;return o;
+}
+function pg1(o){
+  var s="",L=20,v=o.v,cols=[[20,190],[210,250],[460,120],[580,90],[670,110]],y,i;
+  s+=T(400,32,YR+"分　給与所得者の保険料控除申告書",18,KK,{a:"middle",b:1});
+  s+=T(400,50,"記入イメージです。公式の様式とは異なります。実際は会社の用紙に書き写してください。",10.5,GR,{a:"middle"});
+  s+=Rc(L,60,12,12,RED,1.8)+T(L+17,70,"赤い枠＝自分で書く欄",11)+T(200,70,"赤い文字",11,RED,{b:1})+T(252,70,"＝記入内容",11)+Sl(350,58,40,16)+T(396,70,"斜線＝書かなくてよい欄",11);
+  s+=Fld(L,80,300,44,"所轄税務署長","n","zm")+Fld(320,80,460,44,"給与の支払者の名称・法人番号・所在地","c");
+  s+=Fld(L,124,380,44,"あなたの氏名","n","nm")+Fld(400,124,380,44,"あなたの住所又は居所","n","ad");
+  s+=Band(L,178,760,"生命保険料控除");
+  ["区分","保険会社・種類・契約者・受取人など","払った保険料等","計算式","控除額"].forEach(function(t,k){s+=Hd(cols[k][0],200,cols[k][1],22,t);});
+  var rw=[["A",o.young?"式Ⅱ":"式Ⅰ",o.a1],["B","式Ⅲ",o.b1],["C","式Ⅰ",o.kg],["D","式Ⅰ",o.d1],["E","式Ⅲ",o.e1]];
+  rw.forEach(function(r,i){
+    y=222+i*38;cols.forEach(function(c){s+=Cl(c[0],y,c[1],38);});s+=T(26,y+23,NM[r[0]],10.5);
+    if(v[r[0]]>0)s+=Nd(210,y,250,38)+Tx(210,y,250,38,FV["c_"+r[0]],10)+T(574,y+24,cm(v[r[0]])+"円",12,RED,{a:"end"})+T(625,y+24,r[1],11,RED,{a:"middle"})+T(774,y+24,cm(r[2])+"円",12,RED,{a:"end"});
+    else s+=Sl(210,y,570,38);
+  });
+  var lf=[[20,190,"一般の生命保険料の控除額 ㋑",o.ip],[210,190,"介護医療保険料の控除額 ㋺",o.kg],[400,190,"個人年金保険料の控除額 ㋩",o.nk],[590,190,"生命保険料控除額 計（最高12万円）",o.life]];
+  lf.forEach(function(c){s+=Cl(c[0],420,c[1],46)+T(c[0]+6,434,c[2],9);if(c[3]>0)s+=T(c[0]+c[1]-6,458,cm(c[3])+"円",c[0]===590?15:13,RED,{a:"end",b:1});});
+  s+=Cl(L,476,760,62)+T(L+5,489,"☆ 年齢23歳未満の扶養親族（氏名・個人番号・生年月日・所得の見積額など）",10)+(o.young&&v.A>0?Nd(L,489,760,49)+Tx(L,489,760,49,FV.yn,11):Sl(L,476,760,62));
+  s+=Band(L,550,760,"地震保険料控除");
+  ["区分","保険会社・種類・契約者など","払った保険料等","計算式","控除額"].forEach(function(t,k){s+=Hd(cols[k][0],572,cols[k][1],22,t);});
+  [["Q","全額",o.q1],["R","10,000円超は÷2＋5,000円",o.r1]].forEach(function(r,i){
+    y=594+i*38;cols.forEach(function(c){s+=Cl(c[0],y,c[1],38);});s+=T(26,y+23,NM[r[0]],10.5);
+    if(v[r[0]]>0)s+=Nd(210,y,250,38)+Tx(210,y,250,38,FV["c_"+r[0]],10)+T(574,y+24,cm(v[r[0]])+"円",12,RED,{a:"end"})+T(625,y+24,r[0]==="Q"?"全額":"式",11,RED,{a:"middle"})+T(774,y+24,cm(r[2])+"円",12,RED,{a:"end"});
+    else s+=Sl(210,y,570,38);
+  });
+  s+=Cl(L,678,760,40)+T(L+6,702,"地震保険料控除額（最高5万円）",11)+((v.Q>0||v.R>0)?T(774,704,cm(o.quake)+"円",15,RED,{a:"end",b:1}):Sl(400,678,380,40));
+  s+=Band(L,730,760,"社会保険料控除・小規模企業共済等掛金控除");
+  ["区分","支払先・保険の種類など","払った金額","計算式","控除額"].forEach(function(t,k){s+=Hd(cols[k][0],752,cols[k][1],22,t);});
+  [["S",o.S],["U",o.U]].forEach(function(r,i){
+    y=774+i*38;cols.forEach(function(c){s+=Cl(c[0],y,c[1],38);});s+=T(26,y+23,NM[r[0]],10.5);
+    if(r[1]>0)s+=Nd(210,y,250,38)+Tx(210,y,250,38,FV["c_"+r[0]],10)+T(574,y+24,cm(r[1])+"円",12,RED,{a:"end"})+T(625,y+24,"全額",11,RED,{a:"middle"})+T(774,y+24,cm(r[1])+"円",12,RED,{a:"end"});
+    else s+=Sl(210,y,570,38);
+  });
+  var nt=["払った保険料は、配当金（割戻金）を引いたあとの金額です（控除証明書の「証明額」）。","「新」は平成24年（2012年）1月1日以後、「旧」は平成23年（2011年）12月31日以前の契約です。","控除証明書（国民年金保険料や小規模企業共済は証明書）は、添付または提示します。","給与から天引きされた社会保険料（健康保険・厚生年金）は、ここには書きません。団体保険などの生命保険料は書きます。","保険金などの受取人は、あなたや配偶者、親族である必要があります。"];
+  nt.forEach(function(t,i){s+=T(L+6,884+i*21,"・"+t,10.5);});
+  s+=T(L+6,1004,"参照：国税庁「令和8年分 年末調整 保険料控除申告書の記載例」 https://www.nta.go.jp/users/gensen/nencho/index.htm",10,GR);
+  s+=T(400,1110,"国税庁の公式ツールではありません。最終判断は、会社の担当者または税務署に確認してください。",10,GR,{a:"middle"});
+  return s;
+}
+function pg2(o){return "";}
+function panel(o){
+  function e(t){return String(t||"").replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");}
+  function f(k,l,ph){return '<label class="lb">'+l+'<input class="inp" data-k="'+k+'" type="text" autocomplete="off" placeholder="'+e(ph)+'" value="'+e(FV[k])+'"></label>';}
+  var h='<details class="card noprint" id="pnl" style="margin:10px 0"><summary>赤枠の欄に書いて、プレビューする（任意）</summary><p class="sub" style="margin:6px 0">入れた内容は、この端末の画面にだけ表示します。送信も保存もしません。画像やPDFにすると、入れた内容もそのまま写ります。個人番号（マイナンバー）の入力欄は用意していません。</p>';
+  h+='<div class="sec">あなた</div>'+f("zm","所轄税務署長（税務署名）")+f("nm","あなたの氏名")+f("ad","あなたの住所又は居所");
+  (o.ks||[]).forEach(function(k){h+=f("c_"+k,NM[k]+"：保険会社・種類・契約者・受取人など","例：○○生命　養老保険　本人　配偶者");});
+  if(o.young&&o.v.A>0)h+=f("yn","☆ 23歳未満の扶養親族（氏名・生年月日・所得の見積額）");
+  return h+'</details>';
+}
+function result(){
+  var o=RS(),v=o.v,h="",d;
+  function money(n){return cm(n)+"円";}
+  h+='<h2>'+YR+'分　申告書の書き方</h2>';
+  h+='<div class="row noprint"><button class="btn p" id="t1" type="button">記入イメージ</button><button class="btn" id="t2" type="button">欄ごとの説明</button></div><div id="frm"></div><div id="lst" style="display:none">';
+  if(!o.ks.length)h+=row("no","保険料控除申告書","今年払った保険や掛金がないので、この申告書は出さなくてよいです。");
+  else{
+    h+=row("yes","あなたの保険は、どの区分？","<ul>"+mapLines().map(function(t){return "<li>"+t+"</li>";}).join("")+"</ul>");
+    h+=row("me","基本の欄","所轄税務署長、あなたの氏名、住所を書きます。給与の支払者（会社）の欄は、会社が書きます。");
+    if(v.A||v.B||v.C||v.D||v.E)h+=row("yes","生命保険料控除","<ul>"+(v.A?"<li>一般（新）Ａ："+money(v.A)+" → "+money(o.a1)+(o.young?"（23歳未満の扶養親族がいるので式Ⅱ）":"（式Ⅰ）")+"</li>":"")+(v.B?"<li>一般（旧）Ｂ："+money(v.B)+" → "+money(o.b1)+"（式Ⅲ）</li>":"")+(v.C?"<li>介護医療（新）Ｃ："+money(v.C)+" → "+money(o.kg)+"</li>":"")+(v.D?"<li>個人年金（新）Ｄ："+money(v.D)+" → "+money(o.d1)+"</li>":"")+(v.E?"<li>個人年金（旧）Ｅ："+money(v.E)+" → "+money(o.e1)+"</li>":"")+"</ul>一般 "+money(o.ip)+"、介護医療 "+money(o.kg)+"、個人年金 "+money(o.nk)+"<br><b>生命保険料控除額（最高12万円） "+money(o.life)+"</b><br>保険会社・種類・契約者・受取人などを、契約ごとに書きます。");
+    else h+=row("no","生命保険料控除","生命保険の契約がないので、書かなくてよいです。");
+    if(o.young&&v.A>0)h+=row("yes","☆ 23歳未満の扶養親族","「一般の生命保険（新）」がある人は、23歳未満の扶養親族の氏名・個人番号・生年月日・所得の見積額を書きます。2人以上いるときは、いずれか1人を書きます。");
+    if(v.Q||v.R)h+=row("yes","地震保険料控除","地震保険料："+money(o.q1)+"、旧長期損害保険料："+money(o.r1)+"<br><b>地震保険料控除額（最高5万円） "+money(o.quake)+"</b>");
+    else h+=row("no","地震保険料控除","地震保険の契約がないので、書かなくてよいです。");
+    if(v.S)h+=row("yes","社会保険料控除","自分で直接払った分："+money(v.S)+"（全額が控除額）。国民年金保険料などは証明書を添付します。給与から天引きされた分は書きません。");
+    else h+=row("no","社会保険料控除","自分で直接払った社会保険料がないので、書かなくてよいです。");
+    if(v.U)h+=row("yes","小規模企業共済等掛金控除","払った掛金："+money(v.U)+"（全額が控除額）。証明書を添付します。");
+    else h+=row("no","小規模企業共済等掛金控除","iDeCoなどの掛金がないので、書かなくてよいです。");
+    h+=row("ask","確認しておくこと","<ul><li>控除証明書は、添付または提示します（旧生命保険料で1契約9,000円以下のものを除く）。</li><li>払った保険料は、配当金（割戻金）を引いた金額です。</li><li>保険金の受取人は、あなたや配偶者、親族である必要があります。</li></ul>");
+  }
+  h+='</div>';
+  h+='<div class="notice">代わりに書くことはしません。これは目安で、国税庁の公式ツールではありません。最終判断は、会社の担当者または税務署に確認してください。</div>';
+  h+='<div class="row noprint"><button class="btn" id="bk" type="button">戻る</button><button class="btn" id="rs" type="button">最初からやり直す</button></div><div class="row noprint"><button class="btn p" id="pdf" type="button">PDFにして保存・共有する</button></div><div class="row noprint"><button class="btn" id="img" type="button">画像にして保存する</button><button class="btn" id="pr" type="button">印刷する</button></div><div id="out" class="noprint"></div><p class="sub noprint">PDFや画像は、この端末の中で作ります。どこにも送りません。保存できないときは、SafariやChromeなどのブラウザで開き直してください。</p>';
+  d=el(h);
+  d.querySelector("#bk").onclick=function(){ans.pop();render();};
+  d.querySelector("#rs").onclick=function(){ans=[];FV={};render();};
+  var out=d.querySelector("#out"),fr=d.querySelector("#frm"),ls=d.querySelector("#lst"),t1=d.querySelector("#t1"),t2=d.querySelector("#t2"),pb=d.querySelector("#pdf"),ib=d.querySelector("#img");
+  var jpg=null,pn=[],blob=null,sv=[],tok=0,tm=0;
+  fr.innerHTML='<p class="sub">赤い枠＝自分で書く欄、赤い文字＝記入内容、斜線＝書かなくてよい欄です。指で拡大したり、横にスクロールしたりできます。</p>'+panel(RS())+'<div id="svgs"></div>';
+  function draw(){var f2=RS();sv=[wrap(pg1(f2))];d.querySelector("#svgs").innerHTML=sv.map(function(x){return '<div class="fw">'+x+'</div>';}).join("");}
+  function sched(){
+    var my=++tok;jpg=null;pn=[];blob=null;out.innerHTML="";pb.disabled=true;pb.textContent="PDFを準備しています…";clearTimeout(tm);
+    tm=setTimeout(function(){prep(sv,function(a,b,bl){if(my!==tok)return;jpg=a;pn=b;blob=bl;pb.disabled=false;pb.textContent="PDFにして保存・共有する";});},500);
+  }
+  fr.addEventListener("input",function(e){var t=e.target;if(t&&t.getAttribute&&t.getAttribute("data-k")){FV[t.getAttribute("data-k")]=t.value;draw();sched();}});
+  draw();sched();
+  t1.onclick=function(){fr.style.display="";ls.style.display="none";t1.className="btn p";t2.className="btn";};
+  t2.onclick=function(){fr.style.display="none";ls.style.display="";t2.className="btn p";t1.className="btn";};
+  d.querySelector("#pr").onclick=function(){window.print();};
+  pb.onclick=function(){
+    if(!blob){out.innerHTML='<div class="notice">この画面ではPDFを作れませんでした。「画像にして保存する」を試すか、SafariやChromeで開き直してください。</div>';return;}
+    var u=URL.createObjectURL(blob);
+    out.innerHTML='<div class="card" style="margin-top:12px"><p style="margin:0 0 8px">PDFを作りました。下のどちらかを押してください。</p><a class="btn p" style="display:block;text-align:center;text-decoration:none;margin-bottom:8px" href="'+u+'" download="fuyou-guide.pdf">PDFをダウンロード</a><a class="btn" style="display:block;text-align:center;text-decoration:none;color:inherit" href="'+u+'" target="_blank" rel="noopener">PDFを開く</a><p class="sub" style="margin:8px 0 0">保存できないときは、下の「画像にして保存する」を使ってください。</p></div>';
+    try{var f=new File([blob],"fuyou-guide.pdf",{type:"application/pdf"});if(navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f],title:"扶養控除等申告書 記入メモ"}).catch(function(){});}catch(e){}
+  };
+  ib.onclick=function(){
+    if(!pn.length){out.innerHTML='<div class="notice">準備中か、この画面では画像を作れませんでした。少し待ってからもう一度押すか、スクリーンショットで保存してください。</div>';return;}
+    var q='<div class="card" style="margin-top:12px"><p style="margin:0 0 8px">画像を長押しして、保存してください（'+pn.length+'枚）。</p>';
+    pn.forEach(function(u,k){q+='<img alt="記入イメージ '+(k+1)+'枚目" src="'+u+'" style="width:100%;border:1px solid var(--bd);margin-bottom:8px"><a class="btn" style="display:block;text-align:center;text-decoration:none;color:inherit;margin-bottom:12px" href="'+u+'" download="fuyou-guide-'+(k+1)+'.png">'+(k+1)+'枚目をダウンロード</a>';});
+    out.innerHTML=q+'</div>';
+  };
+  return d;
+}
+
+render();
+</script>
+</body>
+</html>
